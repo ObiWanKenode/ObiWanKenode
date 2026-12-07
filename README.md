@@ -1,80 +1,68 @@
-<a href="https://github.com/ObiWanKenode">
-  <img src="assets/hero.svg" width="100%" alt="Giulio Peluso — ObiWanKenode" />
-</a>
+# Giulio Alessandro Peluso
 
-<p align="center">
-  <a href="https://github.com/ObiWanKenode">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=FFE81F&center=true&vCenter=true&width=640&lines=Hello+there!+%F0%9F%91%8B;Studente+di+Ingegneria+%40+UNISA+%F0%9F%8E%93;Sviluppatore+Android+in+Kotlin+%F0%9F%93%B1;Creo+giochi+retr%C3%B2+%F0%9F%95%B9%EF%B8%8F;May+the+code+be+with+you+%E2%9C%A8" alt="Typing" />
-  </a>
+**Studente di Informatica · Università degli Studi di Salerno**
+
+Sviluppo applicazioni web e mobile, dall'interfaccia al database. Lavoro spesso in team su progetti strutturati, con documentazione di progetto (RAD, SDD), versionamento su Git e pubblicazione automatizzata.
+
+[![Salerno](https://img.shields.io/badge/Salerno,_Italia-0d1117?style=flat-square&logo=googlemaps&logoColor=white)](https://github.com/ObiWanKenode)
+[![UNISA](https://img.shields.io/badge/UNISA-Informatica-003f7f?style=flat-square)](https://www.unisa.it)
+[![GitHub](https://img.shields.io/github/followers/ObiWanKenode?label=Follower&style=flat-square&logo=github&color=0d1117)](https://github.com/ObiWanKenode?tab=followers)
+
+---
+
+## Progetti in evidenza
+
+### [FantaD](https://github.com/fonzorandy03/Fanta_D)
+App mobile di fantacalcio dedicata alla Serie D, per Android e iOS. Gli utenti creano leghe, invitano amici e competono giornata per giornata con punteggi calcolati secondo il regolamento della lega. Progetto di team di Ingegneria del Software, con documentazione completa (RAD, SDD, verbali).
+
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+
+### [VibeShop](https://github.com/Denis7Kom/website-turbo-layout)
+Piattaforma e-commerce per la musica live: catalogo di concerti, artisti e merchandising, ricerca, carrello e gestione ordini per utenti registrati. Sviluppata in un team di tre persone per il corso di Tecnologie Software per il Web, con architettura a livelli e pattern DAO.
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JSP / Servlet](https://img.shields.io/badge/JSP_/_Servlet-5382A1?style=flat-square&logo=apachetomcat&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+### [Appunti Unisa](https://github.com/Culobomb-Labs/Study) · [sito](https://culobomb-labs.github.io/Study/)
+Portale di appunti, quaderni e quiz per i corsi di Informatica di UNISA. Build statica in Python che genera indici e navigazione, deploy continuo su GitHub Pages tramite GitHub Actions, uso offline con service worker e accesso con Google tramite Firebase.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
+
+### [Giulio-Site](https://github.com/ObiWanKenode/Giulio-Site)
+Sito personale responsive, scritto da zero senza framework. Ospita anche le pagine di supporto delle mie app Android.
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+---
+
+## Competenze tecniche
+
+| Area | Tecnologie |
+|---|---|
+| **Linguaggi** | Java, Kotlin, TypeScript, JavaScript, Python, SQL |
+| **Web** | HTML, CSS, JSP / Servlet |
+| **Mobile** | Android (Kotlin), React Native / Expo |
+| **Dati e backend** | MySQL, PostgreSQL, Supabase, Firebase |
+| **Strumenti** | Git, GitHub Actions, Android Studio, VS Code |
+| **Metodo** | Ingegneria del software, documentazione RAD / SDD, lavoro in team |
+
+---
+
+## Attività su GitHub
+
+<p>
+  <a href="https://github.com/ObiWanKenode?tab=repositories"><img height="160" src="https://github-readme-stats.vercel.app/api?username=ObiWanKenode&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=github_dark" alt="Statistiche GitHub" /></a>
+  <a href="https://github.com/ObiWanKenode?tab=repositories"><img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ObiWanKenode&layout=compact&hide_border=true&theme=github_dark" alt="Linguaggi più usati" /></a>
 </p>
-
-<p align="center">
-  <a href="https://github.com/ObiWanKenode?tab=followers"><img src="https://img.shields.io/github/followers/ObiWanKenode?label=Follower&style=for-the-badge&color=FFE81F&labelColor=0d1117&logo=github" /></a>
-  <a href="https://github.com/ObiWanKenode?tab=repositories"><img src="https://img.shields.io/badge/Base-Salerno_🇮🇹-1f6feb?style=for-the-badge&labelColor=0d1117" /></a>
-  <a href="https://github.com/ObiWanKenode"><img src="https://komarev.com/ghpvc/?username=ObiWanKenode&label=Visite&color=7b2ff7&style=for-the-badge" /></a>
-</p>
-
-<a href="https://github.com/ObiWanKenode"><img src="assets/divider.svg" width="100%" /></a>
-
-## 🛸 `whoami`
-
-```kotlin
-object ObiWanKenode : Jedi(), Developer {
-    override val nome   = "Giulio Alessandro Peluso"
-    override val base   = "Salerno, Italia 🇮🇹"
-    override val studio = "Università degli Studi di Salerno 🎓"
-    override val focus  = listOf("Android 📱", "Game Dev 🕹️", "Web 🌐")
-    override val motto  = "These aren't the bugs you're looking for."
-}
-```
-
-<a href="https://github.com/ObiWanKenode"><img src="assets/divider.svg" width="100%" /></a>
-
-## 🚀 Progetti in orbita
-
-<p align="center">
-  <a href="https://github.com/ObiWanKenode?tab=repositories"><img src="assets/card-stellar.svg" width="49%" alt="Stellar Block" /></a>
-  <a href="https://github.com/ObiWanKenode?tab=repositories"><img src="assets/card-muncho.svg" width="49%" alt="Muncho" /></a>
-  <a href="https://github.com/ObiWanKenode?tab=repositories"><img src="assets/card-fantad.svg" width="49%" alt="FantaD" /></a>
-  <a href="https://github.com/ObiWanKenode/Giulio-Site"><img src="assets/card-site.svg" width="49%" alt="Giulio-Site" /></a>
-</p>
-
-<a href="https://github.com/ObiWanKenode"><img src="assets/divider.svg" width="100%" /></a>
-
-## 🛠️ Arsenale
-
-<p align="center">
-  <a href="https://github.com/ObiWanKenode?tab=repositories">
-    <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,java,html,css,js,git,github,vscode,discord&theme=dark&perline=10" alt="Skills" />
-  </a>
-</p>
-
-<a href="https://github.com/ObiWanKenode"><img src="assets/divider.svg" width="100%" /></a>
-
-## 📊 Rapporto dalla plancia
-
-<p align="center">
-  <a href="https://github.com/ObiWanKenode?tab=repositories"><img height="165" src="https://github-readme-stats.vercel.app/api?username=ObiWanKenode&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&title_color=FFE81F&icon_color=7ee0ff&bg_color=0d1117" /></a>
-  <a href="https://github.com/ObiWanKenode?tab=repositories"><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ObiWanKenode&layout=compact&theme=tokyonight&hide_border=true&title_color=FFE81F&bg_color=0d1117" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/ObiWanKenode"><img src="https://streak-stats.demolab.com?user=ObiWanKenode&theme=tokyonight&hide_border=true&background=0D1117&ring=FFE81F&fire=FF6B3D&currStreakLabel=FFE81F" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/ObiWanKenode"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ObiWanKenode&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=7ee0ff&line=FFE81F&point=ffffff&area=true" /></a>
-</p>
-
-## 🐍 Il serpente divora i miei commit
-
-<a href="https://github.com/ObiWanKenode">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ObiWanKenode/ObiWanKenode/output/github-snake-dark.svg" />
-    <img width="100%" src="https://raw.githubusercontent.com/ObiWanKenode/ObiWanKenode/output/github-snake.svg" alt="Snake" />
-  </picture>
-</a>
-
-<a href="https://github.com/ObiWanKenode"><img src="assets/divider.svg" width="100%" /></a>
-
-<p align="center"><b>✨ May the code be with you ✨</b></p>
