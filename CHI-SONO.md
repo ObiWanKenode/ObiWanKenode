@@ -15,7 +15,6 @@ Sono **Giulio Alessandro Peluso**, studente di **Informatica all'Università deg
 | 🎓 **Studio** | Informatica · Università degli Studi di Salerno |
 | 📍 **Base** | Salerno, Italia |
 | 💼 **Ruolo** | Software Developer · Web & Mobile |
-| ✉️ **Email** | [gpeluso03@gmail.com](mailto:gpeluso03@gmail.com) |
 | 🧭 **Interessi** | Sviluppo mobile, web app, automazione, game development |
 
 ---
