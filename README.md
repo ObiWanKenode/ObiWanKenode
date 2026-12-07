@@ -1,10 +1,10 @@
-<a href="https://github.com/ObiWanKenode">
+<a href="https://github.com/ObiWanKenode/ObiWanKenode/blob/main/CHI-SONO.md">
   <img src="assets/banner.svg" width="100%" alt="Giulio Peluso — Software Developer, Web & Mobile" />
 </a>
 
 <br />
 
-Sviluppo applicazioni **web e mobile**, dall'interfaccia al database. Lavoro spesso in team su progetti strutturati, curando documentazione (RAD, SDD), versionamento con Git e pubblicazione automatizzata.
+<a href="https://github.com/ObiWanKenode/ObiWanKenode/blob/main/CHI-SONO.md"><img src="assets/highlights.svg" width="100%" alt="Web: siti ed e-commerce dal front-end al database · Mobile: app Android in Kotlin e cross-platform con Expo · Team: RAD, SDD, Git e deploy automatizzati" /></a>
 
 ## 🚀 Progetti in evidenza
 

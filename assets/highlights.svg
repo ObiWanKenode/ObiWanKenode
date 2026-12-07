@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220">
+<defs><clipPath id="c0"><rect x="0" y="10" width="320" height="200" rx="24"/></clipPath><linearGradient id="t0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00d2a0"/><stop offset="1" stop-color="#00a3ff"/></linearGradient><clipPath id="c1"><rect x="340" y="10" width="320" height="200" rx="24"/></clipPath><linearGradient id="t1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff3cac"/><stop offset="1" stop-color="#7f5bff"/></linearGradient><clipPath id="c2"><rect x="680" y="10" width="320" height="200" rx="24"/></clipPath><linearGradient id="t2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb000"/><stop offset="1" stop-color="#ff2e63"/></linearGradient><radialGradient id="gl"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<style>.h{font:800 34px -apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif;fill:#fff} .d{font:600 19px -apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif;fill:#fff;opacity:.95} .em{font:40px -apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif}
+.tile{animation:up 5s ease-in-out infinite} @keyframes up{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}</style>
+<g class="tile" style="animation-delay:0.0s">
+<rect x="0" y="10" width="320" height="200" rx="24" fill="url(#t0)"/>
+<circle cx="290" cy="30" r="90" fill="url(#gl)" clip-path="url(#c0)"/>
+<text x="28" y="78" class="em">🌐</text>
+<text x="28" y="128" class="h">Web</text>
+<text x="28" y="162" class="d">Siti ed e-commerce</text>
+<text x="28" y="188" class="d">dal front-end al database</text></g><g class="tile" style="animation-delay:0.4s">
+<rect x="340" y="10" width="320" height="200" rx="24" fill="url(#t1)"/>
+<circle cx="630" cy="30" r="90" fill="url(#gl)" clip-path="url(#c1)"/>
+<text x="368" y="78" class="em">📱</text>
+<text x="368" y="128" class="h">Mobile</text>
+<text x="368" y="162" class="d">App Android in Kotlin</text>
+<text x="368" y="188" class="d">e cross-platform con Expo</text></g><g class="tile" style="animation-delay:0.8s">
+<rect x="680" y="10" width="320" height="200" rx="24" fill="url(#t2)"/>
+<circle cx="970" cy="30" r="90" fill="url(#gl)" clip-path="url(#c2)"/>
+<text x="708" y="78" class="em">🤝</text>
+<text x="708" y="128" class="h">Team</text>
+<text x="708" y="162" class="d">RAD, SDD, Git</text>
+<text x="708" y="188" class="d">e deploy automatizzati</text></g></svg>
