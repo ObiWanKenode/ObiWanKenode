@@ -1,4 +1,4 @@
-<a href="https://github.com/ObiWanKenode">← Torna al profilo</a>
+<a href="https://github.com/ObiWanKenode"><img src="assets/btn-profilo.svg" width="190" alt="← Torna al profilo" /></a>
 
 # 👋 Chi sono
 
@@ -48,8 +48,10 @@ Per collaborazioni, opportunità o semplicemente per due chiacchiere sul codice,
 
 ## 🔗 Approfondisci
 
-- 🚀 [Progetti in evidenza](https://github.com/ObiWanKenode#-progetti-in-evidenza)
-- 🛠️ [Le tecnologie che uso](TECNOLOGIE.md)
-- 📈 [Statistiche GitHub](STATS.md)
+<p>
+  <a href="https://github.com/ObiWanKenode#-progetti-in-evidenza"><img src="assets/btn-progetti.svg" width="250" alt="Progetti in evidenza" /></a>
+  <a href="TECNOLOGIE.md"><img src="assets/btn-tecnologie.svg" width="250" alt="Le tecnologie che uso" /></a>
+  <a href="STATS.md"><img src="assets/btn-statistiche.svg" width="250" alt="Statistiche GitHub" /></a>
+</p>
 
-<a href="https://github.com/ObiWanKenode">← Torna al profilo</a>
+<a href="https://github.com/ObiWanKenode"><img src="assets/btn-profilo.svg" width="190" alt="← Torna al profilo" /></a>

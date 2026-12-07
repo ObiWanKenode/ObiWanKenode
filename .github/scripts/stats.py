@@ -152,7 +152,7 @@ def stats_md(s):
         f'| [{r["nameWithOwner"]}]({r["url"]}) | {(r["primaryLanguage"] or {}).get("name", "—")} | {n} |'
         for r, n in sorted(s["byrepo"], key=lambda x: -x[1]))
     today = datetime.date.today().strftime("%d/%m/%Y")
-    return f"""<a href="https://github.com/ObiWanKenode">← Torna al profilo</a>
+    return f"""<a href="https://github.com/ObiWanKenode"><img src="assets/btn-profilo.svg" width="190" alt="← Torna al profilo" /></a>
 
 # 📈 Statistiche GitHub
 
@@ -190,6 +190,8 @@ def stats_md(s):
 {lang_rows}
 
 <sub>Aggiornato automaticamente il {today}.</sub>
+
+<a href="https://github.com/ObiWanKenode"><img src="assets/btn-profilo.svg" width="190" alt="← Torna al profilo" /></a>
 """
 
 

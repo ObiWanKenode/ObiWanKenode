@@ -1,4 +1,4 @@
-<a href="https://github.com/ObiWanKenode">← Torna al profilo</a>
+<a href="https://github.com/ObiWanKenode"><img src="assets/btn-profilo.svg" width="190" alt="← Torna al profilo" /></a>
 
 # 📈 Statistiche GitHub
 
@@ -44,3 +44,5 @@
 | Java | 3.0% |
 
 <sub>Aggiornato automaticamente il 07/12/2026.</sub>
+
+<a href="https://github.com/ObiWanKenode"><img src="assets/btn-profilo.svg" width="190" alt="← Torna al profilo" /></a>

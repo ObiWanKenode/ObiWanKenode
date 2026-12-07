@@ -1,4 +1,4 @@
-<a href="https://github.com/ObiWanKenode">← Torna al profilo</a>
+<a href="https://github.com/ObiWanKenode"><img src="assets/btn-profilo.svg" width="190" alt="← Torna al profilo" /></a>
 
 # 🛠️ Tecnologie
 
@@ -212,4 +212,4 @@ Editor di codice gratuito di Microsoft, leggero ma potente: debug integrato, ter
 
 ---
 
-<a href="https://github.com/ObiWanKenode">← Torna al profilo</a>
+<a href="https://github.com/ObiWanKenode"><img src="assets/btn-profilo.svg" width="190" alt="← Torna al profilo" /></a>
