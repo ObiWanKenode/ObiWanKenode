@@ -10,13 +10,13 @@
 
 | | |
 |---|---|
-| **Contributi totali** | 237 |
-| **Commit** | 133 |
+| **Contributi totali** | 240 |
+| **Commit** | 136 |
 | **Pull request** | 63 |
 | **Revisioni di pull request** | 21 |
 | **Issue aperte** | 2 |
 | **Giorni attivi** | 33 su 366 |
-| **Media settimanale** | 4.5 contributi |
+| **Media settimanale** | 4.6 contributi |
 | **Giorno più produttivo** | 31 (03/12/2026) |
 | **Giorno preferito** | giovedì |
 | **Streak attuale** | 7 giorni |
@@ -25,8 +25,6 @@
 
 ## Commit per progetto
 
-| Repository | Linguaggio | Commit |
-|---|---|---|
 | [Culobomb-Labs/Study](https://github.com/Culobomb-Labs/Study) | HTML | 82 |
 | [fonzorandy03/Fanta_D](https://github.com/fonzorandy03/Fanta_D) | TypeScript | 20 |
 | [Denis7Kom/website-turbo-layout](https://github.com/Denis7Kom/website-turbo-layout) | Java | 12 |
