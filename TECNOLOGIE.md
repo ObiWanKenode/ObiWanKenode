@@ -4,7 +4,25 @@
 
 Una breve guida alle tecnologie con cui lavoro: cosa sono, a cosa servono e dove trovare la documentazione ufficiale.
 
-[Java](#java) · [Kotlin](#kotlin) · [TypeScript](#typescript) · [JavaScript](#javascript) · [Python](#python) · [HTML](#html) · [CSS](#css) · [React Native](#react-native) · [Android Studio](#android-studio) · [MySQL](#mysql) · [PostgreSQL](#postgresql) · [Supabase](#supabase) · [Firebase](#firebase) · [Git](#git) · [GitHub Actions](#github-actions) · [VS Code](#vs-code)
+<p>
+  <a href="#java" title="Java"><img src="https://skillicons.dev/icons?i=java" width="11%" alt="Java" /></a>
+  <a href="#kotlin" title="Kotlin"><img src="https://skillicons.dev/icons?i=kotlin" width="11%" alt="Kotlin" /></a>
+  <a href="#typescript" title="TypeScript"><img src="https://skillicons.dev/icons?i=ts" width="11%" alt="TypeScript" /></a>
+  <a href="#javascript" title="JavaScript"><img src="https://skillicons.dev/icons?i=js" width="11%" alt="JavaScript" /></a>
+  <a href="#python" title="Python"><img src="https://skillicons.dev/icons?i=python" width="11%" alt="Python" /></a>
+  <a href="#html" title="HTML"><img src="https://skillicons.dev/icons?i=html" width="11%" alt="HTML" /></a>
+  <a href="#css" title="CSS"><img src="https://skillicons.dev/icons?i=css" width="11%" alt="CSS" /></a>
+  <a href="#react-native" title="React Native"><img src="https://skillicons.dev/icons?i=react" width="11%" alt="React Native" /></a>
+  <br />
+  <a href="#android-studio" title="Android Studio"><img src="https://skillicons.dev/icons?i=androidstudio" width="11%" alt="Android Studio" /></a>
+  <a href="#mysql" title="MySQL"><img src="https://skillicons.dev/icons?i=mysql" width="11%" alt="MySQL" /></a>
+  <a href="#postgresql" title="PostgreSQL"><img src="https://skillicons.dev/icons?i=postgres" width="11%" alt="PostgreSQL" /></a>
+  <a href="#supabase" title="Supabase"><img src="https://skillicons.dev/icons?i=supabase" width="11%" alt="Supabase" /></a>
+  <a href="#firebase" title="Firebase"><img src="https://skillicons.dev/icons?i=firebase" width="11%" alt="Firebase" /></a>
+  <a href="#git" title="Git"><img src="https://skillicons.dev/icons?i=git" width="11%" alt="Git" /></a>
+  <a href="#github-actions" title="GitHub Actions"><img src="https://skillicons.dev/icons?i=githubactions" width="11%" alt="GitHub Actions" /></a>
+  <a href="#vs-code" title="VS Code"><img src="https://skillicons.dev/icons?i=vscode" width="11%" alt="VS Code" /></a>
+</p>
 
 ---
 
@@ -16,8 +34,10 @@ Una breve guida alle tecnologie con cui lavoro: cosa sono, a cosa servono e dove
 Linguaggio orientato agli oggetti, fortemente tipizzato, che gira sulla Java Virtual Machine: lo stesso codice compilato funziona su qualsiasi sistema. È uno standard per applicazioni enterprise, backend web e, storicamente, per Android.
 <br clear="left" />
 
-📖 [Documentazione Oracle](https://docs.oracle.com/en/java/)  
-🧩 Dove l'ho usato: [VibeShop](https://github.com/Denis7Kom/website-turbo-layout)
+<p>
+  <a href="https://docs.oracle.com/en/java/"><img src="assets/btn-docs.svg" height="44" alt="Documentazione ufficiale di Java" /></a>
+  <a href="https://github.com/Denis7Kom/website-turbo-layout"><img src="assets/chip-vibeshop.svg" height="44" alt="Usato in VibeShop" /></a>
+</p>
 
 ---
 
@@ -29,7 +49,9 @@ Linguaggio orientato agli oggetti, fortemente tipizzato, che gira sulla Java Vir
 Linguaggio moderno e conciso creato da JetBrains, interoperabile al 100% con Java. Riduce il codice ripetitivo e previene gli errori da valori null. Google lo indica come linguaggio principale per lo sviluppo Android.
 <br clear="left" />
 
-📖 [Documentazione Kotlin](https://kotlinlang.org/docs/home.html)
+<p>
+  <a href="https://kotlinlang.org/docs/home.html"><img src="assets/btn-docs.svg" height="44" alt="Documentazione ufficiale di Kotlin" /></a>
+</p>
 
 ---
 
@@ -41,8 +63,10 @@ Linguaggio moderno e conciso creato da JetBrains, interoperabile al 100% con Jav
 Estensione di JavaScript che aggiunge i tipi statici. Gli errori vengono intercettati mentre si scrive il codice invece che a runtime, e i progetti grandi restano più facili da mantenere. Viene compilato in JavaScript normale.
 <br clear="left" />
 
-📖 [Documentazione TypeScript](https://www.typescriptlang.org/docs/)  
-🧩 Dove l'ho usato: [FantaD](https://github.com/fonzorandy03/Fanta_D)
+<p>
+  <a href="https://www.typescriptlang.org/docs/"><img src="assets/btn-docs.svg" height="44" alt="Documentazione ufficiale di TypeScript" /></a>
+  <a href="https://github.com/fonzorandy03/Fanta_D"><img src="assets/chip-fantad.svg" height="44" alt="Usato in FantaD" /></a>
+</p>
 
 ---
 
@@ -54,8 +78,11 @@ Estensione di JavaScript che aggiunge i tipi statici. Gli errori vengono interce
 Il linguaggio del web: rende interattive le pagine nel browser e, con Node.js, si usa anche lato server. È dinamico, basato su eventi e supportato da ogni browser moderno.
 <br clear="left" />
 
-📖 [Guida MDN](https://developer.mozilla.org/it/docs/Web/JavaScript)  
-🧩 Dove l'ho usato: [Giulio-Site](https://github.com/ObiWanKenode/Giulio-Site), [VibeShop](https://github.com/Denis7Kom/website-turbo-layout)
+<p>
+  <a href="https://developer.mozilla.org/it/docs/Web/JavaScript"><img src="assets/btn-docs.svg" height="44" alt="Documentazione ufficiale di JavaScript" /></a>
+  <a href="https://github.com/ObiWanKenode/Giulio-Site"><img src="assets/chip-site.svg" height="44" alt="Usato in Giulio-Site" /></a>
+  <a href="https://github.com/Denis7Kom/website-turbo-layout"><img src="assets/chip-vibeshop.svg" height="44" alt="Usato in VibeShop" /></a>
+</p>
 
 ---
 
@@ -67,8 +94,10 @@ Il linguaggio del web: rende interattive le pagine nel browser e, con Node.js, s
 Linguaggio dalla sintassi leggibile e versatile, usato per automazione, script, analisi dati, intelligenza artificiale e backend. Ha una libreria standard molto ricca.
 <br clear="left" />
 
-📖 [Documentazione Python](https://docs.python.org/3/)  
-🧩 Dove l'ho usato: [Appunti Unisa](https://github.com/Culobomb-Labs/Study)
+<p>
+  <a href="https://docs.python.org/3/"><img src="assets/btn-docs.svg" height="44" alt="Documentazione ufficiale di Python" /></a>
+  <a href="https://github.com/Culobomb-Labs/Study"><img src="assets/chip-study.svg" height="44" alt="Usato in Appunti Unisa" /></a>
+</p>
 
 ---
 
@@ -80,8 +109,11 @@ Linguaggio dalla sintassi leggibile e versatile, usato per automazione, script, 
 Linguaggio di markup che definisce struttura e contenuto delle pagine web: titoli, paragrafi, link, immagini, form. Un HTML semantico migliora accessibilità e indicizzazione.
 <br clear="left" />
 
-📖 [Guida MDN](https://developer.mozilla.org/it/docs/Web/HTML)  
-🧩 Dove l'ho usato: [Giulio-Site](https://github.com/ObiWanKenode/Giulio-Site), [Appunti Unisa](https://github.com/Culobomb-Labs/Study)
+<p>
+  <a href="https://developer.mozilla.org/it/docs/Web/HTML"><img src="assets/btn-docs.svg" height="44" alt="Documentazione ufficiale di HTML" /></a>
+  <a href="https://github.com/ObiWanKenode/Giulio-Site"><img src="assets/chip-site.svg" height="44" alt="Usato in Giulio-Site" /></a>
+  <a href="https://github.com/Culobomb-Labs/Study"><img src="assets/chip-study.svg" height="44" alt="Usato in Appunti Unisa" /></a>
+</p>
 
 ---
 
@@ -93,8 +125,10 @@ Linguaggio di markup che definisce struttura e contenuto delle pagine web: titol
 Linguaggio che descrive l'aspetto delle pagine: colori, tipografia, layout, animazioni. Con Flexbox, Grid e le media query si costruiscono interfacce che si adattano a ogni schermo.
 <br clear="left" />
 
-📖 [Guida MDN](https://developer.mozilla.org/it/docs/Web/CSS)  
-🧩 Dove l'ho usato: [Giulio-Site](https://github.com/ObiWanKenode/Giulio-Site)
+<p>
+  <a href="https://developer.mozilla.org/it/docs/Web/CSS"><img src="assets/btn-docs.svg" height="44" alt="Documentazione ufficiale di CSS" /></a>
+  <a href="https://github.com/ObiWanKenode/Giulio-Site"><img src="assets/chip-site.svg" height="44" alt="Usato in Giulio-Site" /></a>
+</p>
 
 ---
 
@@ -106,8 +140,10 @@ Linguaggio che descrive l'aspetto delle pagine: colori, tipografia, layout, anim
 Framework di Meta per creare app mobile native per Android e iOS da un unico codice in JavaScript o TypeScript, con componenti in stile React. Con Expo si semplificano build, test e pubblicazione.
 <br clear="left" />
 
-📖 [Documentazione React Native](https://reactnative.dev/docs/getting-started)  
-🧩 Dove l'ho usato: [FantaD](https://github.com/fonzorandy03/Fanta_D)
+<p>
+  <a href="https://reactnative.dev/docs/getting-started"><img src="assets/btn-docs.svg" height="44" alt="Documentazione ufficiale di React Native" /></a>
+  <a href="https://github.com/fonzorandy03/Fanta_D"><img src="assets/chip-fantad.svg" height="44" alt="Usato in FantaD" /></a>
+</p>
 
 ---
 
@@ -119,7 +155,9 @@ Framework di Meta per creare app mobile native per Android e iOS da un unico cod
 L'ambiente di sviluppo ufficiale per Android, basato su IntelliJ IDEA. Include editor del codice e dei layout, emulatori, profiler delle prestazioni e strumenti per pubblicare su Google Play.
 <br clear="left" />
 
-📖 [Guida Android Developers](https://developer.android.com/studio/intro)
+<p>
+  <a href="https://developer.android.com/studio/intro"><img src="assets/btn-docs.svg" height="44" alt="Documentazione ufficiale di Android Studio" /></a>
+</p>
 
 ---
 
@@ -131,8 +169,10 @@ L'ambiente di sviluppo ufficiale per Android, basato su IntelliJ IDEA. Include e
 Database relazionale open source tra i più diffusi al mondo. Organizza i dati in tabelle collegate e si interroga in SQL; è molto usato come base per siti e applicazioni web.
 <br clear="left" />
 
-📖 [Documentazione MySQL](https://dev.mysql.com/doc/)  
-🧩 Dove l'ho usato: [VibeShop](https://github.com/Denis7Kom/website-turbo-layout)
+<p>
+  <a href="https://dev.mysql.com/doc/"><img src="assets/btn-docs.svg" height="44" alt="Documentazione ufficiale di MySQL" /></a>
+  <a href="https://github.com/Denis7Kom/website-turbo-layout"><img src="assets/chip-vibeshop.svg" height="44" alt="Usato in VibeShop" /></a>
+</p>
 
 ---
 
@@ -144,8 +184,10 @@ Database relazionale open source tra i più diffusi al mondo. Organizza i dati i
 Database relazionale open source avanzato, noto per affidabilità e rispetto degli standard SQL. Supporta tipi di dato complessi, JSON, transazioni e funzioni personalizzate.
 <br clear="left" />
 
-📖 [Documentazione PostgreSQL](https://www.postgresql.org/docs/)  
-🧩 Dove l'ho usato: [FantaD](https://github.com/fonzorandy03/Fanta_D)
+<p>
+  <a href="https://www.postgresql.org/docs/"><img src="assets/btn-docs.svg" height="44" alt="Documentazione ufficiale di PostgreSQL" /></a>
+  <a href="https://github.com/fonzorandy03/Fanta_D"><img src="assets/chip-fantad.svg" height="44" alt="Usato in FantaD" /></a>
+</p>
 
 ---
 
@@ -157,8 +199,10 @@ Database relazionale open source avanzato, noto per affidabilità e rispetto deg
 Piattaforma backend open source costruita su PostgreSQL. Offre database, autenticazione, API generate automaticamente, storage e aggiornamenti in tempo reale senza dover gestire un server.
 <br clear="left" />
 
-📖 [Documentazione Supabase](https://supabase.com/docs)  
-🧩 Dove l'ho usato: [FantaD](https://github.com/fonzorandy03/Fanta_D)
+<p>
+  <a href="https://supabase.com/docs"><img src="assets/btn-docs.svg" height="44" alt="Documentazione ufficiale di Supabase" /></a>
+  <a href="https://github.com/fonzorandy03/Fanta_D"><img src="assets/chip-fantad.svg" height="44" alt="Usato in FantaD" /></a>
+</p>
 
 ---
 
@@ -170,8 +214,10 @@ Piattaforma backend open source costruita su PostgreSQL. Offre database, autenti
 Piattaforma di Google per app web e mobile: autenticazione, database Firestore, hosting e notifiche, tutto gestito nel cloud.
 <br clear="left" />
 
-📖 [Documentazione Firebase](https://firebase.google.com/docs)  
-🧩 Dove l'ho usato: [Appunti Unisa](https://github.com/Culobomb-Labs/Study)
+<p>
+  <a href="https://firebase.google.com/docs"><img src="assets/btn-docs.svg" height="44" alt="Documentazione ufficiale di Firebase" /></a>
+  <a href="https://github.com/Culobomb-Labs/Study"><img src="assets/chip-study.svg" height="44" alt="Usato in Appunti Unisa" /></a>
+</p>
 
 ---
 
@@ -183,7 +229,9 @@ Piattaforma di Google per app web e mobile: autenticazione, database Firestore, 
 Sistema di controllo versione distribuito: traccia ogni modifica al codice, permette di lavorare su branch separati e di unire il lavoro di più persone senza perdere nulla.
 <br clear="left" />
 
-📖 [Documentazione Git](https://git-scm.com/doc)
+<p>
+  <a href="https://git-scm.com/doc"><img src="assets/btn-docs.svg" height="44" alt="Documentazione ufficiale di Git" /></a>
+</p>
 
 ---
 
@@ -195,8 +243,11 @@ Sistema di controllo versione distribuito: traccia ogni modifica al codice, perm
 Servizio di automazione integrato in GitHub. Esegue test, build e deploy a ogni modifica del codice o a orari programmati (CI/CD), con flussi descritti in file YAML.
 <br clear="left" />
 
-📖 [Documentazione GitHub](https://docs.github.com/actions)  
-🧩 Dove l'ho usato: [Appunti Unisa](https://github.com/Culobomb-Labs/Study), [questo profilo](https://github.com/ObiWanKenode/ObiWanKenode)
+<p>
+  <a href="https://docs.github.com/actions"><img src="assets/btn-docs.svg" height="44" alt="Documentazione ufficiale di GitHub Actions" /></a>
+  <a href="https://github.com/Culobomb-Labs/Study"><img src="assets/chip-study.svg" height="44" alt="Usato in Appunti Unisa" /></a>
+  <a href="https://github.com/ObiWanKenode/ObiWanKenode"><img src="assets/chip-profilo.svg" height="44" alt="Usato in Questo profilo" /></a>
+</p>
 
 ---
 
@@ -208,8 +259,11 @@ Servizio di automazione integrato in GitHub. Esegue test, build e deploy a ogni 
 Editor di codice gratuito di Microsoft, leggero ma potente: debug integrato, terminale, Git e migliaia di estensioni per ogni linguaggio.
 <br clear="left" />
 
-📖 [Documentazione VS Code](https://code.visualstudio.com/docs)
+<p>
+  <a href="https://code.visualstudio.com/docs"><img src="assets/btn-docs.svg" height="44" alt="Documentazione ufficiale di VS Code" /></a>
+</p>
 
 ---
+
 
 <a href="https://github.com/ObiWanKenode"><img src="assets/btn-profilo.svg" width="190" alt="← Torna al profilo" /></a>
