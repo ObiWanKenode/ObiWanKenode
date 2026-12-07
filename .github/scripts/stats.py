@@ -56,7 +56,7 @@ def summarize(u):
         "streak": cur, "longest": longest, "weeks": weeks[-26:], "langs": langs,
         "issues": cc["totalIssueContributions"], "reviews": cc["totalPullRequestReviewContributions"],
         "days": days,
-        "byrepo": [(r["repository"], r["contributions"]["totalCount"]) for r in cc["commitContributionsByRepository"]],
+        "byrepo": [(r["repository"], r["contributions"]["totalCount"]) for r in cc["commitContributionsByRepository"] if r["repository"]["nameWithOwner"].lower() != f"{USER}/{USER}".lower()],
     }
 
 
