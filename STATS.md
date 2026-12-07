@@ -10,8 +10,8 @@
 
 | | |
 |---|---|
-| **Contributi totali** | 240 |
-| **Commit** | 136 |
+| **Contributi totali** | 241 |
+| **Commit** | 137 |
 | **Pull request** | 63 |
 | **Revisioni di pull request** | 21 |
 | **Issue aperte** | 2 |
@@ -25,10 +25,10 @@
 
 ## Commit per progetto
 
-| [Culobomb-Labs/Study](https://github.com/Culobomb-Labs/Study) | HTML | 82 |
-| [fonzorandy03/Fanta_D](https://github.com/fonzorandy03/Fanta_D) | TypeScript | 20 |
-| [Denis7Kom/website-turbo-layout](https://github.com/Denis7Kom/website-turbo-layout) | Java | 12 |
-| [ObiWanKenode/Giulio-Site](https://github.com/ObiWanKenode/Giulio-Site) | HTML | 3 |
+<a href="https://github.com/Culobomb-Labs/Study"><img src="assets/repo-culobomb-labs-study.svg" width="100%" alt="Culobomb-Labs/Study: 82 commit" /></a>
+<a href="https://github.com/fonzorandy03/Fanta_D"><img src="assets/repo-fonzorandy03-fanta_d.svg" width="100%" alt="fonzorandy03/Fanta_D: 20 commit" /></a>
+<a href="https://github.com/Denis7Kom/website-turbo-layout"><img src="assets/repo-denis7kom-website-turbo-layout.svg" width="100%" alt="Denis7Kom/website-turbo-layout: 12 commit" /></a>
+<a href="https://github.com/ObiWanKenode/Giulio-Site"><img src="assets/repo-obiwankenode-giulio-site.svg" width="100%" alt="ObiWanKenode/Giulio-Site: 3 commit" /></a>
 
 ## Linguaggi
 
