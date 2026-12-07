@@ -1,0 +1,110 @@
+"""Genera assets/stats.svg con le statistiche GitHub di ObiWanKenode."""
+import json, os, sys, html, datetime, urllib.request
+
+USER = os.environ.get("GH_USER", "ObiWanKenode")
+OUT = os.path.join(os.path.dirname(__file__), "..", "..", "assets", "stats.svg")
+F = "-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif"
+
+QUERY = """
+query($login:String!){ user(login:$login){
+  contributionsCollection{ totalCommitContributions totalPullRequestContributions
+    contributionCalendar{ totalContributions weeks{ contributionDays{ contributionCount date } } } }
+  repositories(ownerAffiliations:OWNER, privacy:PUBLIC, first:100){ totalCount
+    nodes{ stargazerCount languages(first:10, orderBy:{field:SIZE,direction:DESC}){ edges{ size node{ name color } } } } }
+  repositoriesContributedTo(first:100, includeUserRepositories:false, contributionTypes:[COMMIT,PULL_REQUEST,REPOSITORY]){ totalCount
+    nodes{ languages(first:10, orderBy:{field:SIZE,direction:DESC}){ edges{ size node{ name color } } } } }
+}}"""
+
+
+def fetch():
+    req = urllib.request.Request(
+        "https://api.github.com/graphql",
+        data=json.dumps({"query": QUERY, "variables": {"login": USER}}).encode(),
+        headers={"Authorization": f"bearer {os.environ['GITHUB_TOKEN']}", "Content-Type": "application/json"},
+    )
+    data = json.load(urllib.request.urlopen(req))
+    if "errors" in data:
+        sys.exit(f"GraphQL: {data['errors']}")
+    return data["data"]["user"]
+
+
+def summarize(u):
+    cc = u["contributionsCollection"]
+    days = [d for w in cc["contributionCalendar"]["weeks"] for d in w["contributionDays"]]
+    weeks = [sum(d["contributionCount"] for d in w["contributionDays"]) for w in cc["contributionCalendar"]["weeks"]]
+    longest = cur = run = 0
+    for d in days:
+        run = run + 1 if d["contributionCount"] else 0
+        longest = max(longest, run)
+    for d in reversed(days):
+        if d["contributionCount"]:
+            cur += 1
+        elif cur or d["date"] != datetime.date.today().isoformat():
+            break
+    langs = {}
+    for repo in u["repositories"]["nodes"] + u["repositoriesContributedTo"]["nodes"]:
+        for e in repo["languages"]["edges"]:
+            n = e["node"]["name"]
+            langs.setdefault(n, [0, e["node"]["color"] or "#cccccc"])[0] += e["size"]
+    return {
+        "total": cc["contributionCalendar"]["totalContributions"],
+        "commits": cc["totalCommitContributions"],
+        "prs": cc["totalPullRequestContributions"],
+        "repos": u["repositories"]["totalCount"] + u["repositoriesContributedTo"]["totalCount"],
+        "stars": sum(r["stargazerCount"] for r in u["repositories"]["nodes"]),
+        "streak": cur, "longest": longest, "weeks": weeks[-26:], "langs": langs,
+    }
+
+
+def render(s):
+    e = html.escape
+    tiles = [("Contributi", s["total"], "nell'ultimo anno"), ("Commit", s["commits"], "nell'ultimo anno"),
+             ("Repository", s["repos"], "personali e di team"), ("Streak", s["streak"], f"record: {s['longest']} giorni")]
+    t = ""
+    for i, (lab, val, sub) in enumerate(tiles):
+        x = 40 + i * 235
+        t += (f'<rect x="{x}" y="78" width="220" height="118" rx="20" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".3"/>'
+              f'<text x="{x+22}" y="110" class="l">{lab}</text><text x="{x+22}" y="158" class="v">{val}</text>'
+              f'<text x="{x+22}" y="182" class="s">{e(sub)}</text>')
+    wk = s["weeks"] or [0]
+    mx = max(wk) or 1
+    bw = 920 / len(wk)
+    bars = "".join(
+        f'<rect x="{40+i*bw+2:.1f}" y="{306-max(4,v/mx*70):.1f}" width="{bw-4:.1f}" height="{max(4,v/mx*70):.1f}" rx="3" fill="#fff" fill-opacity="{.35+.65*v/mx:.2f}"/>'
+        for i, v in enumerate(wk))
+    tot = sum(v[0] for v in s["langs"].values()) or 1
+    top = sorted(s["langs"].items(), key=lambda kv: -kv[1][0])[:6]
+    bar, leg, x = "", "", 40.0
+    for i, (n, (sz, col)) in enumerate(top):
+        w = 920 * sz / tot
+        bar += f'<rect x="{x:.1f}" y="352" width="{w:.1f}" height="16" fill="{col}"/>'
+        x += w
+        lx = 40 + (i % 3) * 307
+        ly = 400 + (i // 3) * 30
+        leg += (f'<circle cx="{lx+8}" cy="{ly-6}" r="8" fill="{col}" stroke="#fff" stroke-width="2"/>'
+                f'<text x="{lx+24}" y="{ly}" class="lg">{e(n)} <tspan opacity=".75">{100*sz/tot:.1f}%</tspan></text>')
+    bar += f'<rect x="{x:.1f}" y="352" width="{960-x:.1f}" height="16" fill="#fff" fill-opacity=".3"/>'
+    today = datetime.date.today().strftime("%d/%m/%Y")
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="460" viewBox="0 0 1000 460">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6a3df0"/><stop offset=".5" stop-color="#3a47d5"/><stop offset="1" stop-color="#00a3ff"/></linearGradient>
+<radialGradient id="o"><stop offset="0" stop-color="#ff3cac" stop-opacity=".55"/><stop offset="1" stop-color="#ff3cac" stop-opacity="0"/></radialGradient>
+<clipPath id="c"><rect width="1000" height="460" rx="26"/><rect x="40" y="352" width="920" height="16" rx="8"/></clipPath>
+<clipPath id="lb"><rect x="40" y="352" width="920" height="16" rx="8"/></clipPath></defs>
+<style>.h{{font:800 30px {F};fill:#fff}} .u{{font:600 15px {F};fill:#fff;opacity:.7}} .l{{font:700 17px {F};fill:#fff;opacity:.85}}
+.v{{font:800 44px {F};fill:#fff}} .s{{font:500 14px {F};fill:#fff;opacity:.75}} .lg{{font:700 17px {F};fill:#fff}} .k{{font:700 16px {F};fill:#fff;opacity:.85}}
+.o{{animation:o 10s ease-in-out infinite}} @keyframes o{{0%,100%{{transform:translate(0,0)}}50%{{transform:translate(-120px,40px)}}}}</style>
+<g clip-path="url(#c)"><rect width="1000" height="460" fill="url(#g)"/><circle class="o" cx="900" cy="60" r="300" fill="url(#o)"/>
+<text x="40" y="52" class="h">Attività su GitHub</text><text x="960" y="50" text-anchor="end" class="u">aggiornato il {today}</text>
+{t}<text x="40" y="226" class="k">Contributi nelle ultime 26 settimane</text>{bars}
+<text x="40" y="340" class="k">Linguaggi nei miei progetti</text><g clip-path="url(#lb)">{bar}</g>{leg}</g></svg>'''
+
+
+if __name__ == "__main__":
+    if len(sys.argv) > 1 and sys.argv[1] == "--demo":
+        demo = {"total": 412, "commits": 356, "prs": 21, "repos": 6, "stars": 6, "streak": 9, "longest": 23,
+                "weeks": [3, 0, 5, 12, 8, 2, 0, 14, 22, 9, 4, 6, 18, 25, 11, 7, 0, 3, 16, 20, 13, 9, 27, 31, 12, 19],
+                "langs": {"TypeScript": [500, "#3178c6"], "Java": [380, "#b07219"], "HTML": [300, "#e34c26"],
+                          "JavaScript": [200, "#f1e05a"], "CSS": [150, "#663399"], "Python": [90, "#3572A5"]}}
+        open(OUT, "w").write(render(demo))
+    else:
+        open(OUT, "w").write(render(summarize(fetch())))
