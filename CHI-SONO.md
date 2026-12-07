@@ -42,7 +42,7 @@ Con **Culobomb Labs** curo **Appunti Unisa**, un portale di appunti e quiz per i
 
 Per collaborazioni, opportunità o semplicemente per due chiacchiere sul codice, scrivimi:
 
-<a href="mailto:gpeluso03@gmail.com"><img src="https://img.shields.io/badge/gpeluso03@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="mailto:gpeluso03@gmail.com"><img src="assets/email.svg" width="320" alt="Scrivimi: gpeluso03@gmail.com" /></a>
 
 ---
 
