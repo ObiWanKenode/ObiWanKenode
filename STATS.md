@@ -10,13 +10,13 @@
 
 | | |
 |---|---|
-| **Contributi totali** | 229 |
-| **Commit** | 125 |
+| **Contributi totali** | 237 |
+| **Commit** | 133 |
 | **Pull request** | 63 |
 | **Revisioni di pull request** | 21 |
 | **Issue aperte** | 2 |
 | **Giorni attivi** | 33 su 366 |
-| **Media settimanale** | 4.4 contributi |
+| **Media settimanale** | 4.5 contributi |
 | **Giorno più produttivo** | 31 (03/12/2026) |
 | **Giorno preferito** | giovedì |
 | **Streak attuale** | 7 giorni |
@@ -36,10 +36,10 @@
 
 | Linguaggio | Quota |
 |---|---|
-| HTML | 77.6% |
+| HTML | 77.5% |
 | TypeScript | 7.9% |
-| JavaScript | 4.4% |
-| PLpgSQL | 3.9% |
+| JavaScript | 4.3% |
+| PLpgSQL | 4.0% |
 | CSS | 3.2% |
 | Java | 3.0% |
 
