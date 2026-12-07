@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="210" viewBox="0 0 480 210">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f472b6"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#111831"/><stop offset="1" stop-color="#0a0f1e"/></linearGradient>
+<radialGradient id="gl" cx="100%" cy="0%" r="70%"><stop offset="0" stop-color="#f472b6" stop-opacity=".18"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/></radialGradient></defs>
+<style>.h{font:700 21px -apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif;fill:#f8fafc} .x{font:500 12.5px -apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif;fill:#94a3b8} .d{font:400 14px -apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif;fill:#cbd5e1} .t{font:600 12px -apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif;fill:#f472b6} .i{font:800 17px -apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif;fill:#fff} .a{font:600 13px -apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif;fill:#64748b}</style>
+<rect x=".5" y=".5" width="479" height="209" rx="14" fill="url(#bg)" stroke="#ffffff" stroke-opacity=".10"/>
+<rect x=".5" y=".5" width="479" height="209" rx="14" fill="url(#gl)"/>
+<rect x="28" y="0.5" width="80" height="3" rx="1.5" fill="url(#g)"/>
+<rect x="28" y="28" width="44" height="44" rx="11" fill="url(#g)"/>
+<text x="50" y="56" text-anchor="middle" class="i">VS</text>
+<text x="86" y="47" class="h">VibeShop</text>
+<text x="86" y="67" class="x">E-commerce · Tecnologie Software per il Web</text>
+<text x="452" y="47" text-anchor="end" class="a">↗</text>
+<text x="28" y="106" class="d">Piattaforma per la musica live: concerti, artisti</text><text x="28" y="126" class="d">e merchandising, con carrello e ordini.</text><text x="28" y="146" class="d">Architettura a livelli con pattern DAO.</text><rect x="28" y="166" width="51.6" height="24" rx="6" fill="#f472b6" fill-opacity=".12"/><text x="53.8" y="182" text-anchor="middle" class="t">Java</text><rect x="87.6" y="166" width="118.2" height="24" rx="6" fill="#f472b6" fill-opacity=".12"/><text x="146.7" y="182" text-anchor="middle" class="t">JSP / Servlet</text><rect x="213.8" y="166" width="59.0" height="24" rx="6" fill="#f472b6" fill-opacity=".12"/><text x="243.3" y="182" text-anchor="middle" class="t">MySQL</text><rect x="280.8" y="166" width="96.0" height="24" rx="6" fill="#f472b6" fill-opacity=".12"/><text x="328.8" y="182" text-anchor="middle" class="t">JavaScript</text>
+</svg>
