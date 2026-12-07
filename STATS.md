@@ -10,8 +10,8 @@
 
 | | |
 |---|---|
-| **Contributi totali** | 228 |
-| **Commit** | 124 |
+| **Contributi totali** | 229 |
+| **Commit** | 125 |
 | **Pull request** | 63 |
 | **Revisioni di pull request** | 21 |
 | **Issue aperte** | 2 |
@@ -30,7 +30,6 @@
 | [Culobomb-Labs/Study](https://github.com/Culobomb-Labs/Study) | HTML | 82 |
 | [fonzorandy03/Fanta_D](https://github.com/fonzorandy03/Fanta_D) | TypeScript | 20 |
 | [Denis7Kom/website-turbo-layout](https://github.com/Denis7Kom/website-turbo-layout) | Java | 12 |
-| [ObiWanKenode/ObiWanKenode](https://github.com/ObiWanKenode/ObiWanKenode) | — | 7 |
 | [ObiWanKenode/Giulio-Site](https://github.com/ObiWanKenode/Giulio-Site) | HTML | 3 |
 
 ## Linguaggi
