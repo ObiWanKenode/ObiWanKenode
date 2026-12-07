@@ -180,9 +180,18 @@ def stats_md(s):
     best_s = f'{best["contributionCount"]} ({datetime.date.fromisoformat(best["date"]).strftime("%d/%m/%Y")})' if best else "—"
     tot = sum(v[0] for v in s["langs"].values()) or 1
     lang_rows = "\n".join(f"| {n} | {100*v[0]/tot:.1f}% |" for n, v in sorted(s["langs"].items(), key=lambda kv: -kv[1][0]))
-    repo_rows = "\n".join(
-        f'| [{r["nameWithOwner"]}]({r["url"]}) | {(r["primaryLanguage"] or {}).get("name", "—")} | {n} |'
-        for r, n in sorted(s["byrepo"], key=lambda x: -x[1]))
+    ranked = sorted(s["byrepo"], key=lambda x: -x[1])
+    mx = ranked[0][1] if ranked else 1
+    adir = os.path.dirname(OUT)
+    for f in os.listdir(adir):
+        if f.startswith("repo-") and f.endswith(".svg"):
+            os.remove(os.path.join(adir, f))
+    cards = []
+    for k, (r, n) in enumerate(ranked, 1):
+        slug = r["nameWithOwner"].replace("/", "-").lower()
+        open(os.path.join(adir, f"repo-{slug}.svg"), "w").write(repo_card(r, n, mx, k))
+        cards.append(f'<a href="{r["url"]}"><img src="assets/repo-{slug}.svg" width="100%" alt="{r["nameWithOwner"]}: {n} commit" /></a>')
+    repo_rows = "\n".join(cards)
     today = datetime.date.today().strftime("%d/%m/%Y")
     return f"""<a href="https://github.com/ObiWanKenode"><img src="assets/btn-profilo.svg" width="190" alt="← Torna al profilo" /></a>
 
