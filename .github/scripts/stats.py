@@ -7,7 +7,8 @@ F = "-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,'Helvetica Neue',A
 
 QUERY = """
 query($login:String!){ user(login:$login){
-  contributionsCollection{ totalCommitContributions totalPullRequestContributions
+  contributionsCollection{ totalCommitContributions totalPullRequestContributions totalIssueContributions totalPullRequestReviewContributions
+    commitContributionsByRepository(maxRepositories:25){ repository{ nameWithOwner url description primaryLanguage{ name color } } contributions{ totalCount } }
     contributionCalendar{ totalContributions weeks{ contributionDays{ contributionCount date } } } }
   repositories(ownerAffiliations:OWNER, privacy:PUBLIC, first:100){ totalCount
     nodes{ stargazerCount languages(first:10, orderBy:{field:SIZE,direction:DESC}){ edges{ size node{ name color } } } } }
@@ -53,6 +54,9 @@ def summarize(u):
         "repos": u["repositories"]["totalCount"] + u["repositoriesContributedTo"]["totalCount"],
         "stars": sum(r["stargazerCount"] for r in u["repositories"]["nodes"]),
         "streak": cur, "longest": longest, "weeks": weeks[-26:], "langs": langs,
+        "issues": cc["totalIssueContributions"], "reviews": cc["totalPullRequestReviewContributions"],
+        "days": days,
+        "byrepo": [(r["repository"], r["contributions"]["totalCount"]) for r in cc["commitContributionsByRepository"]],
     }
 
 
@@ -99,6 +103,96 @@ def render(s):
 <text x="40" y="340" class="k">Linguaggi nei miei progetti</text><g clip-path="url(#lb)">{bar}</g>{leg}</g></svg>'''
 
 
+MONTHS = ["Gen", "Feb", "Mar", "Apr", "Mag", "Giu", "Lug", "Ago", "Set", "Ott", "Nov", "Dic"]
+SCALE = ["#ffffff26", "#ffd6f0", "#ff8fd1", "#ff3cac", "#c21fff"]
+
+
+def heatmap(days):
+    if not days:
+        return ""
+    first = datetime.date.fromisoformat(days[0]["date"])
+    offset = (first.weekday() + 1) % 7  # settimana che inizia di domenica, come su GitHub
+    mx = max(d["contributionCount"] for d in days) or 1
+    cells, months, last_m = "", "", None
+    for i, d in enumerate(days):
+        k = i + offset
+        col, row = k // 7, k % 7
+        x, y = 70 + col * 16.5, 80 + row * 16.5
+        c = d["contributionCount"]
+        lvl = 0 if c == 0 else min(4, 1 + int(3 * c / mx))
+        cells += f'<rect x="{x:.1f}" y="{y:.1f}" width="13" height="13" rx="3.5" fill="{SCALE[lvl]}"><title>{d["date"]}: {c}</title></rect>'
+        dt = datetime.date.fromisoformat(d["date"])
+        if row == 0 and dt.month != last_m:
+            last_m = dt.month
+            months += f'<text x="{x:.1f}" y="70" class="m">{MONTHS[dt.month-1]}</text>'
+    legend = "".join(f'<rect x="{828+i*18}" y="214" width="13" height="13" rx="3.5" fill="{c}"/>' for i, c in enumerate(SCALE))
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b1145"/><stop offset=".6" stop-color="#2a1660"/><stop offset="1" stop-color="#3a47d5"/></linearGradient>
+<clipPath id="c"><rect width="1000" height="250" rx="26"/></clipPath></defs>
+<style>.h{{font:800 26px {F};fill:#fff}} .m{{font:600 13px {F};fill:#fff;opacity:.75}} .w{{font:600 12px {F};fill:#fff;opacity:.6}}</style>
+<g clip-path="url(#c)"><rect width="1000" height="250" fill="url(#g)"/>
+<text x="40" y="44" class="h">Calendario dei contributi</text>
+{months}<text x="30" y="106" class="w">Lun</text><text x="30" y="139" class="w">Mer</text><text x="30" y="172" class="w">Ven</text>
+{cells}<text x="790" y="225" class="w">Meno</text>{legend}<text x="922" y="225" class="w">Più</text></g></svg>'''
+
+
+def stats_md(s):
+    days = s["days"]
+    active = sum(1 for d in days if d["contributionCount"])
+    best = max(days, key=lambda d: d["contributionCount"]) if days else None
+    wd = [0] * 7
+    for d in days:
+        wd[datetime.date.fromisoformat(d["date"]).weekday()] += d["contributionCount"]
+    names = ["lunedì", "martedì", "mercoledì", "giovedì", "venerdì", "sabato", "domenica"]
+    fav = names[wd.index(max(wd))] if any(wd) else "—"
+    best_s = f'{best["contributionCount"]} ({datetime.date.fromisoformat(best["date"]).strftime("%d/%m/%Y")})' if best else "—"
+    tot = sum(v[0] for v in s["langs"].values()) or 1
+    lang_rows = "\n".join(f"| {n} | {100*v[0]/tot:.1f}% |" for n, v in sorted(s["langs"].items(), key=lambda kv: -kv[1][0]))
+    repo_rows = "\n".join(
+        f'| [{r["nameWithOwner"]}]({r["url"]}) | {(r["primaryLanguage"] or {}).get("name", "—")} | {n} |'
+        for r, n in sorted(s["byrepo"], key=lambda x: -x[1]))
+    today = datetime.date.today().strftime("%d/%m/%Y")
+    return f"""<a href="https://github.com/ObiWanKenode">← Torna al profilo</a>
+
+# 📈 Statistiche GitHub
+
+<a href="https://github.com/ObiWanKenode"><img src="assets/stats.svg" width="100%" alt="Riepilogo" /></a>
+
+<a href="https://github.com/ObiWanKenode"><img src="assets/heatmap.svg" width="100%" alt="Calendario dei contributi" /></a>
+
+## Riepilogo dell'ultimo anno
+
+| | |
+|---|---|
+| **Contributi totali** | {s['total']} |
+| **Commit** | {s['commits']} |
+| **Pull request** | {s['prs']} |
+| **Revisioni di pull request** | {s['reviews']} |
+| **Issue aperte** | {s['issues']} |
+| **Giorni attivi** | {active} su {len(days)} |
+| **Media settimanale** | {s['total']/max(1,len(days)/7):.1f} contributi |
+| **Giorno più produttivo** | {best_s} |
+| **Giorno preferito** | {fav} |
+| **Streak attuale** | {s['streak']} giorni |
+| **Streak record** | {s['longest']} giorni |
+| **Repository (personali e di team)** | {s['repos']} |
+
+## Commit per progetto
+
+| Repository | Linguaggio | Commit |
+|---|---|---|
+{repo_rows or "| — | — | — |"}
+
+## Linguaggi
+
+| Linguaggio | Quota |
+|---|---|
+{lang_rows}
+
+<sub>Aggiornato automaticamente il {today}.</sub>
+"""
+
+
 if __name__ == "__main__":
     if len(sys.argv) > 1 and sys.argv[1] == "--demo":
         demo = {"total": 412, "commits": 356, "prs": 21, "repos": 6, "stars": 6, "streak": 9, "longest": 23,
@@ -107,4 +201,7 @@ if __name__ == "__main__":
                           "JavaScript": [200, "#f1e05a"], "CSS": [150, "#663399"], "Python": [90, "#3572A5"]}}
         open(OUT, "w").write(render(demo))
     else:
-        open(OUT, "w").write(render(summarize(fetch())))
+        s = summarize(fetch())
+        open(OUT, "w").write(render(s))
+        open(os.path.join(os.path.dirname(OUT), "heatmap.svg"), "w").write(heatmap(s["days"]))
+        open(os.path.join(os.path.dirname(OUT), "..", "STATS.md"), "w").write(stats_md(s))

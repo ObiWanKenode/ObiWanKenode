@@ -21,4 +21,4 @@ Sviluppo applicazioni **web e mobile**, dall'interfaccia al database. Lavoro spe
 
 ## 📈 Attività
 
-<a href="https://github.com/ObiWanKenode?tab=repositories"><img src="assets/stats.svg" width="100%" alt="Statistiche GitHub" /></a>
+<a href="https://github.com/ObiWanKenode/ObiWanKenode/blob/main/STATS.md"><img src="assets/stats.svg" width="100%" alt="Statistiche GitHub" /></a>
