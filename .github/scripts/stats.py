@@ -136,6 +136,38 @@ def heatmap(days):
 {cells}<text x="790" y="225" class="w">Meno</text>{legend}<text x="922" y="225" class="w">Più</text></g></svg>'''
 
 
+def repo_card(r, n, mx, rank):
+    e = html.escape
+    lang = r.get("primaryLanguage") or {"name": "—", "color": "#8b949e"}
+    col = lang.get("color") or "#8b949e"
+    owner, name = r["nameWithOwner"].split("/")
+    desc = (r.get("description") or "").strip()
+    if len(desc) > 70:
+        desc = desc[:67].rstrip() + "…"
+    pct = n / mx if mx else 0
+    bw = 600 * pct
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150">
+<defs><linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="{col}"/><stop offset="1" stop-color="{col}" stop-opacity=".55"/></linearGradient>
+<radialGradient id="gl" cx="0%" cy="50%" r="60%"><stop offset="0" stop-color="{col}" stop-opacity=".22"/><stop offset="1" stop-color="{col}" stop-opacity="0"/></radialGradient>
+<clipPath id="c"><rect x="2" y="2" width="996" height="146" rx="18"/></clipPath></defs>
+<style>.r{{font:800 20px {F};fill:{col}}} .o{{font:600 20px {F};fill:#8b949e}} .n{{font:800 36px {F};fill:#f0f6fc}}
+.d{{font:500 21px {F};fill:#c9d1d9}} .c{{font:800 52px {F};fill:#f0f6fc}} .cl{{font:700 18px {F};fill:#8b949e;letter-spacing:2px}} .l{{font:700 19px {F};fill:#c9d1d9}}
+.g{{animation:grow 1.4s cubic-bezier(.2,.8,.2,1) both}} @keyframes grow{{from{{transform:scaleX(0)}}to{{transform:scaleX(1)}}}}
+.p{{animation:pl 2s ease-in-out infinite}} @keyframes pl{{0%,100%{{opacity:1}}50%{{opacity:.35}}}}</style>
+<g clip-path="url(#c)"><rect width="1000" height="150" fill="#0d1117"/><rect width="1000" height="150" fill="url(#gl)"/>
+<rect x="0" y="0" width="8" height="150" fill="{col}"/></g>
+<rect x="2" y="2" width="996" height="146" rx="18" fill="none" stroke="{col}" stroke-opacity=".55" stroke-width="2"/>
+<text x="40" y="40" class="r">#{rank}</text><text x="82" y="40" class="o">{e(owner)} /</text>
+<text x="40" y="82" class="n">{e(name)}</text>
+<text x="40" y="114" class="d">{e(desc) if desc else "&#160;"}</text>
+<circle cx="48" cy="134" r="0" fill="none"/>
+<rect x="40" y="128" width="600" height="8" rx="4" fill="#30363d"/>
+<rect class="g" style="transform-origin:40px 0" x="40" y="128" width="{max(bw,8):.1f}" height="8" rx="4" fill="url(#bar)"/>
+<circle class="p" cx="742" cy="44" r="8" fill="{col}"/><text x="760" y="51" class="l">{e(lang["name"])}</text>
+<text x="958" y="112" text-anchor="end" class="c">{n}</text><text x="958" y="136" text-anchor="end" class="cl">COMMIT</text>
+</svg>'''
+
+
 def stats_md(s):
     days = s["days"]
     active = sum(1 for d in days if d["contributionCount"])
@@ -179,9 +211,7 @@ def stats_md(s):
 
 ## Commit per progetto
 
-| Repository | Linguaggio | Commit |
-|---|---|---|
-{repo_rows or "| — | — | — |"}
+{repo_rows or "_Nessun commit nell'ultimo anno._"}
 
 ## Linguaggi
 
