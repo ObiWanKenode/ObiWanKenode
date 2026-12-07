@@ -15,6 +15,7 @@ Sono **Giulio Alessandro Peluso**, studente di **Informatica all'Università deg
 | 🎓 **Studio** | Informatica · Università degli Studi di Salerno |
 | 📍 **Base** | Salerno, Italia |
 | 💼 **Ruolo** | Software Developer · Web & Mobile |
+| ✉️ **Email** | [gpeluso03@gmail.com](mailto:gpeluso03@gmail.com) |
 | 🧭 **Interessi** | Sviluppo mobile, web app, automazione, game development |
 
 ---
@@ -34,6 +35,14 @@ Molti dei miei progetti nascono in gruppo. In **FantaD** facciamo parte di un te
 ## ⚙️ Automazione
 
 Con **Culobomb Labs** curo **Appunti Unisa**, un portale di appunti e quiz per i corsi di Informatica: una build in **Python** genera il sito, **GitHub Actions** lo pubblica a ogni modifica e un service worker lo rende consultabile anche offline. Anche questo profilo si aggiorna da solo: le statistiche vengono ricalcolate ogni notte da un workflow che ho scritto.
+
+---
+
+## ✉️ Contatti
+
+Per collaborazioni, opportunità o semplicemente per due chiacchiere sul codice, scrivimi:
+
+<a href="mailto:gpeluso03@gmail.com"><img src="https://img.shields.io/badge/gpeluso03@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 ---
 
