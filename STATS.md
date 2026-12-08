@@ -15,7 +15,7 @@
 | **Pull request** | 63 |
 | **Revisioni di pull request** | 21 |
 | **Issue aperte** | 2 |
-| **Giorni attivi** | 33 su 366 |
+| **Giorni attivi** | 33 su 367 |
 | **Media settimanale** | 4.6 contributi |
 | **Giorno più produttivo** | 31 (03/12/2026) |
 | **Giorno preferito** | giovedì |
@@ -41,6 +41,6 @@
 | CSS | 3.2% |
 | Java | 3.0% |
 
-<sub>Aggiornato automaticamente il 07/12/2026.</sub>
+<sub>Aggiornato automaticamente il 08/12/2026.</sub>
 
 <a href="https://github.com/ObiWanKenode"><img src="assets/btn-profilo.svg" width="190" alt="← Torna al profilo" /></a>
