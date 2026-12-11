@@ -2,7 +2,7 @@
 import os
 from design import *
 
-A = os.path.join(os.path.dirname(__file__), "..", "..", "assets")
+A = os.path.join(os.path.dirname(__file__), "..", "..", "img")
 
 
 def save(name, svg):

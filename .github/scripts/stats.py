@@ -1,8 +1,8 @@
-"""Genera assets/stats.svg con le statistiche GitHub di ObiWanKenode."""
+"""Genera img/stats.svg con le statistiche GitHub di ObiWanKenode."""
 import json, os, sys, html, datetime, urllib.request
 
 USER = os.environ.get("GH_USER", "ObiWanKenode")
-OUT = os.path.join(os.path.dirname(__file__), "..", "..", "assets", "stats.svg")
+OUT = os.path.join(os.path.dirname(__file__), "..", "..", "img", "stats.svg")
 sys.path.insert(0, os.path.dirname(__file__))
 from design import F, S, M, BG, BD, TX, MU, DM, SOLID, C, grad, frame, e  # noqa: E402
 
@@ -171,18 +171,18 @@ def stats_md(s):
     for k, (r, n) in enumerate(ranked, 1):
         slug = r["nameWithOwner"].replace("/", "-").lower()
         open(os.path.join(adir, f"repo-{slug}.svg"), "w").write(repo_card(r, n, mx, k))
-        cards.append(f'<a href="{r["url"]}"><img src="assets/repo-{slug}.svg" width="100%" alt="{r["nameWithOwner"]}: {n} commit" /></a>')
+        cards.append(f'<a href="{r["url"]}"><img src="img/repo-{slug}.svg" width="100%" alt="{r["nameWithOwner"]}: {n} commit" /></a>')
     repo_rows = "\n".join(cards)
     today = datetime.date.today().strftime("%d/%m/%Y")
-    return f"""<a href="https://github.com/ObiWanKenode"><img src="assets/btn-profilo.svg" width="230" alt="← Torna al profilo" /></a>
+    return f"""<a href="https://github.com/ObiWanKenode"><img src="img/btn-profilo.svg" width="230" alt="← Torna al profilo" /></a>
 
-<img src="assets/t-statistiche.svg" width="100%" alt="Statistiche GitHub" />
+<img src="img/t-statistiche.svg" width="100%" alt="Statistiche GitHub" />
 
-<a href="https://github.com/ObiWanKenode"><img src="assets/stats.svg" width="100%" alt="Riepilogo" /></a>
+<a href="https://github.com/ObiWanKenode"><img src="img/stats.svg" width="100%" alt="Riepilogo" /></a>
 
-<a href="https://github.com/ObiWanKenode"><img src="assets/heatmap.svg" width="100%" alt="Calendario dei contributi" /></a>
+<a href="https://github.com/ObiWanKenode"><img src="img/heatmap.svg" width="100%" alt="Calendario dei contributi" /></a>
 
-<img src="assets/t-riepilogo.svg" width="100%" alt="Riepilogo dell'ultimo anno" />
+<img src="img/t-riepilogo.svg" width="100%" alt="Riepilogo dell'ultimo anno" />
 
 | | |
 |---|---|
@@ -199,11 +199,11 @@ def stats_md(s):
 | **Streak record** | {s['longest']} giorni |
 | **Repository (personali e di team)** | {s['repos']} |
 
-<img src="assets/t-commit-progetto.svg" width="100%" alt="Commit per progetto" />
+<img src="img/t-commit-progetto.svg" width="100%" alt="Commit per progetto" />
 
 {repo_rows or "_Nessun commit nell'ultimo anno._"}
 
-<img src="assets/t-linguaggi.svg" width="100%" alt="Linguaggi" />
+<img src="img/t-linguaggi.svg" width="100%" alt="Linguaggi" />
 
 | Linguaggio | Quota |
 |---|---|
@@ -211,7 +211,7 @@ def stats_md(s):
 
 <sub>Aggiornato automaticamente il {today}.</sub>
 
-<a href="https://github.com/ObiWanKenode"><img src="assets/btn-profilo.svg" width="230" alt="← Torna al profilo" /></a>
+<a href="https://github.com/ObiWanKenode"><img src="img/btn-profilo.svg" width="230" alt="← Torna al profilo" /></a>
 """
 
 
@@ -224,7 +224,7 @@ def bust_cache():
         p = os.path.join(root, f)
         if os.path.exists(p):
             t = open(p).read()
-            open(p, "w").write(re.sub(r'(assets/[\w.-]+\.svg)(\?v=[\w-]*)?"', rf'\g<1>?v={v}"', t))
+            open(p, "w").write(re.sub(r'(img/[\w.-]+\.svg)(\?v=[\w-]*)?"', rf'\g<1>?v={v}"', t))
 
 
 if __name__ == "__main__":
