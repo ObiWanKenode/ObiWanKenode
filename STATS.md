@@ -1,12 +1,12 @@
-<a href="https://github.com/ObiWanKenode"><img src="assets/btn-profilo.svg" width="230" alt="← Torna al profilo" /></a>
+<a href="https://github.com/ObiWanKenode"><img src="assets/btn-profilo.svg?v=20261211a" width="230" alt="← Torna al profilo" /></a>
 
-<img src="assets/t-statistiche.svg" width="100%" alt="Statistiche GitHub" />
+<img src="assets/t-statistiche.svg?v=20261211a" width="100%" alt="Statistiche GitHub" />
 
-<a href="https://github.com/ObiWanKenode"><img src="assets/stats.svg" width="100%" alt="Riepilogo" /></a>
+<a href="https://github.com/ObiWanKenode"><img src="assets/stats.svg?v=20261211a" width="100%" alt="Riepilogo" /></a>
 
-<a href="https://github.com/ObiWanKenode"><img src="assets/heatmap.svg" width="100%" alt="Calendario dei contributi" /></a>
+<a href="https://github.com/ObiWanKenode"><img src="assets/heatmap.svg?v=20261211a" width="100%" alt="Calendario dei contributi" /></a>
 
-<img src="assets/t-riepilogo.svg" width="100%" alt="Riepilogo dell'ultimo anno" />
+<img src="assets/t-riepilogo.svg?v=20261211a" width="100%" alt="Riepilogo dell'ultimo anno" />
 
 | | |
 |---|---|
@@ -23,14 +23,14 @@
 | **Streak record** | 7 giorni |
 | **Repository (personali e di team)** | 5 |
 
-<img src="assets/t-commit-progetto.svg" width="100%" alt="Commit per progetto" />
+<img src="assets/t-commit-progetto.svg?v=20261211a" width="100%" alt="Commit per progetto" />
 
-<a href="https://github.com/Culobomb-Labs/Study"><img src="assets/repo-culobomb-labs-study.svg" width="100%" alt="Culobomb-Labs/Study: 82 commit" /></a>
-<a href="https://github.com/fonzorandy03/Fanta_D"><img src="assets/repo-fonzorandy03-fanta_d.svg" width="100%" alt="fonzorandy03/Fanta_D: 20 commit" /></a>
-<a href="https://github.com/Denis7Kom/website-turbo-layout"><img src="assets/repo-denis7kom-website-turbo-layout.svg" width="100%" alt="Denis7Kom/website-turbo-layout: 12 commit" /></a>
-<a href="https://github.com/ObiWanKenode/Giulio-Site"><img src="assets/repo-obiwankenode-giulio-site.svg" width="100%" alt="ObiWanKenode/Giulio-Site: 3 commit" /></a>
+<a href="https://github.com/Culobomb-Labs/Study"><img src="assets/repo-culobomb-labs-study.svg?v=20261211a" width="100%" alt="Culobomb-Labs/Study: 82 commit" /></a>
+<a href="https://github.com/fonzorandy03/Fanta_D"><img src="assets/repo-fonzorandy03-fanta_d.svg?v=20261211a" width="100%" alt="fonzorandy03/Fanta_D: 20 commit" /></a>
+<a href="https://github.com/Denis7Kom/website-turbo-layout"><img src="assets/repo-denis7kom-website-turbo-layout.svg?v=20261211a" width="100%" alt="Denis7Kom/website-turbo-layout: 12 commit" /></a>
+<a href="https://github.com/ObiWanKenode/Giulio-Site"><img src="assets/repo-obiwankenode-giulio-site.svg?v=20261211a" width="100%" alt="ObiWanKenode/Giulio-Site: 3 commit" /></a>
 
-<img src="assets/t-linguaggi.svg" width="100%" alt="Linguaggi" />
+<img src="assets/t-linguaggi.svg?v=20261211a" width="100%" alt="Linguaggi" />
 
 | Linguaggio | Quota |
 |---|---|
@@ -43,4 +43,4 @@
 
 <sub>Aggiornato automaticamente il 11/12/2026.</sub>
 
-<a href="https://github.com/ObiWanKenode"><img src="assets/btn-profilo.svg" width="230" alt="← Torna al profilo" /></a>
+<a href="https://github.com/ObiWanKenode"><img src="assets/btn-profilo.svg?v=20261211a" width="230" alt="← Torna al profilo" /></a>

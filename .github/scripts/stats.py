@@ -215,9 +215,22 @@ def stats_md(s):
 """
 
 
+def bust_cache():
+    """Cambia il parametro ?v= delle immagini, così l'app di GitHub non mostra versioni vecchie."""
+    import re
+    v = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%d%H%M")
+    root = os.path.join(os.path.dirname(OUT), "..")
+    for f in ["README.md", "CHI-SONO.md", "TECNOLOGIE.md", "STATS.md"]:
+        p = os.path.join(root, f)
+        if os.path.exists(p):
+            t = open(p).read()
+            open(p, "w").write(re.sub(r'(assets/[\w.-]+\.svg)(\?v=[\w-]*)?"', rf'\g<1>?v={v}"', t))
+
+
 if __name__ == "__main__":
     s = summarize(fetch())
     open(OUT, "w").write(render(s))
     open(os.path.join(os.path.dirname(OUT), "heatmap.svg"), "w").write(heatmap(s["days"]))
     open(os.path.join(os.path.dirname(OUT), "..", "STATS.md"), "w").write(stats_md(s))
     update_cards(s["byrepo"])
+    bust_cache()
