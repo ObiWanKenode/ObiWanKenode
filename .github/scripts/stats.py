@@ -62,27 +62,27 @@ def summarize(u):
 
 
 def render(s):
-    tiles = [(s["total"], "contributi"), (s["commits"], "commit"), (s["prs"], "pull request"), (s["reviews"], "code review")]
-    inner = (f'<text x="40" y="60" style="font:500 28px {S};fill:url(#ac)">Attività su GitHub</text>'
-             f'<text x="960" y="56" text-anchor="end" style="font:500 13px {M};fill:{DM}">ultimi 12 mesi</text>')
+    tiles = [(s["total"], "contributi"), (s["commits"], "commit"), (s["prs"], "pull request"), (s["reviews"], "review")]
+    inner = (f'<text x="40" y="64" style="font:500 36px {S};fill:url(#ac)">Attività su GitHub</text>'
+             f'<text x="960" y="60" text-anchor="end" style="font:500 18px {M};fill:{DM}">ultimi 12 mesi</text>')
     for k, (v, l) in enumerate(tiles):
         x = 40 + k * 232
-        inner += (f'<rect x="{x}" y="84" width="216" height="110" rx="12" fill="#111114" stroke="{BD}"/>'
-                  f'<text x="{x+20}" y="148" style="font:700 44px {F};fill:{TX};letter-spacing:-1.5px">{v}</text>'
-                  f'<text x="{x+20}" y="176" style="font:500 14px {M};fill:{DM}">{l}</text>')
+        inner += (f'<rect x="{x}" y="94" width="216" height="130" rx="14" fill="#111114" stroke="{BD}"/>'
+                  f'<text x="{x+22}" y="166" style="font:700 54px {F};fill:{TX};letter-spacing:-1.5px">{v}</text>'
+                  f'<text x="{x+22}" y="202" style="font:500 19px {M};fill:{DM}">{l}</text>')
     tot = sum(v[0] for v in s["langs"].values()) or 1
-    top = sorted(s["langs"].items(), key=lambda kv: -kv[1][0])[:4]
+    top = sorted(s["langs"].items(), key=lambda kv: -kv[1][0])[:3]
     rest = 100 - sum(100 * v[0] / tot for _, v in top)
     items = [(n, 100 * v[0] / tot, v[1]) for n, v in top] + ([("Altro", rest, "#3f3f46")] if rest > 0.05 else [])
     x, bar, leg = 40.0, "", ""
     for i, (n, p, col) in enumerate(items):
         w = 920 * p / 100
-        bar += f'<rect x="{x:.1f}" y="222" width="{w:.1f}" height="8" fill="{col}"/>'
+        bar += f'<rect x="{x:.1f}" y="256" width="{w:.1f}" height="12" fill="{col}"/>'
         x += w
-        leg += (f'<circle cx="{46+i*184}" cy="262" r="5" fill="{col}"/>'
-                f'<text x="{60+i*184}" y="268" style="font:500 15px {F};fill:#d4d4d8">{e(n)} <tspan fill="{DM}">{p:.1f}%</tspan></text>')
-    inner += f'<clipPath id="lb"><rect x="40" y="222" width="920" height="8" rx="4"/></clipPath><g clip-path="url(#lb)">{bar}</g>{leg}'
-    return frame(1000, 300, inner)
+        leg += (f'<circle cx="{48+i*232}" cy="304" r="7" fill="{col}"/>'
+                f'<text x="{64+i*232}" y="311" style="font:600 20px {F};fill:{TX}">{e(n)} <tspan fill="{DM}" font-weight="500">{p:.0f}%</tspan></text>')
+    inner += f'<clipPath id="lb"><rect x="40" y="256" width="920" height="12" rx="6"/></clipPath><g clip-path="url(#lb)">{bar}</g>{leg}'
+    return frame(1000, 344, inner)
 
 
 MONTHS = ["Gen", "Feb", "Mar", "Apr", "Mag", "Giu", "Lug", "Ago", "Set", "Ott", "Nov", "Dic"]
@@ -99,20 +99,20 @@ def heatmap(days):
     for i, d in enumerate(days):
         k = i + offset
         col, row = k // 7, k % 7
-        x, y = 70 + col * 16.5, 90 + row * 16.5
+        x, y = 74 + col * 16.4, 108 + row * 16.4
         c = d["contributionCount"]
         lvl = 0 if c == 0 else min(4, 1 + int(3 * c / mx))
-        cells += f'<rect x="{x:.1f}" y="{y:.1f}" width="13" height="13" rx="3" fill="{SCALE[lvl]}"><title>{d["date"]}: {c}</title></rect>'
+        cells += f'<rect x="{x:.1f}" y="{y:.1f}" width="13.4" height="13.4" rx="3" fill="{SCALE[lvl]}"><title>{d["date"]}: {c}</title></rect>'
         dt = datetime.date.fromisoformat(d["date"])
-        if row == 0 and dt.month != last_m:
+        if row == 0 and dt.month != last_m and col < 52:
             last_m = dt.month
-            months += f'<text x="{x:.1f}" y="80" style="font:500 13px {M};fill:{DM}">{MONTHS[dt.month-1]}</text>'
-    legend = "".join(f'<rect x="{826+i*18}" y="224" width="13" height="13" rx="3" fill="{c}"/>' for i, c in enumerate(SCALE))
-    days_l = "".join(f'<text x="28" y="{y}" style="font:500 12px {M};fill:{DM}">{t}</text>' for t, y in [("Lun", 116), ("Mer", 149), ("Ven", 182)])
-    inner = (f'<text x="40" y="50" style="font:500 28px {S};fill:url(#ac)">Calendario dei contributi</text>'
-             f'{months}{days_l}{cells}<text x="784" y="235" style="font:500 12px {M};fill:{DM}">meno</text>{legend}'
-             f'<text x="920" y="235" style="font:500 12px {M};fill:{DM}">più</text>')
-    return frame(1000, 260, inner)
+            months += f'<text x="{x:.1f}" y="96" style="font:500 17px {M};fill:{DM}">{MONTHS[dt.month-1]}</text>'
+    legend = "".join(f'<rect x="{808+i*20}" y="248" width="15" height="15" rx="3" fill="{c}"/>' for i, c in enumerate(SCALE))
+    days_l = "".join(f'<text x="22" y="{y}" style="font:500 15px {M};fill:{DM}">{t}</text>' for t, y in [("Lun", 136), ("Mer", 169), ("Ven", 202)])
+    inner = (f'<text x="40" y="56" style="font:500 36px {S};fill:url(#ac)">Calendario dei contributi</text>'
+             f'{months}{days_l}{cells}<text x="752" y="261" style="font:500 16px {M};fill:{DM}">meno</text>{legend}'
+             f'<text x="912" y="261" style="font:500 16px {M};fill:{DM}">più</text>')
+    return frame(1000, 290, inner)
 
 
 def repo_card(r, n, mx, rank):
@@ -120,18 +120,18 @@ def repo_card(r, n, mx, rank):
     col = lang.get("color") or "#8b949e"
     owner, name = r["nameWithOwner"].split("/")
     desc = (r.get("description") or "").strip()
-    if len(desc) > 70:
-        desc = desc[:67].rstrip() + "…"
-    bw = max(8, 620 * (n / mx if mx else 0))
+    if len(desc) > 46:
+        desc = desc[:44].rstrip() + "…"
+    bw = max(10, 640 * (n / mx if mx else 0))
     inner = f'''<style>.g{{animation:grow 1.4s cubic-bezier(.2,.8,.2,1) both;transform-origin:40px 0}} @keyframes grow{{from{{transform:scaleX(0)}}to{{transform:scaleX(1)}}}}</style>
-<text x="40" y="44" style="font:500 15px {M};fill:{SOLID}">#{rank}</text><text x="76" y="44" style="font:500 15px {M};fill:{DM}">{e(owner)} /</text>
-<text x="40" y="88" style="font:500 36px {S};fill:url(#ac)">{e(name)}</text>
-<text x="40" y="118" style="font:400 18px {F};fill:{MU}">{e(desc) if desc else "&#160;"}</text>
-<rect x="40" y="134" width="620" height="6" rx="3" fill="#1c1c20"/><rect class="g" x="40" y="134" width="{bw:.1f}" height="6" rx="3" fill="url(#ac)"/>
-<circle cx="736" cy="40" r="6" fill="{col}"/><text x="750" y="45" style="font:500 15px {M};fill:{MU}">{e(lang["name"])}</text>
-<text x="958" y="110" text-anchor="end" style="font:700 44px {F};fill:{TX};letter-spacing:-1.5px">{n}</text>
-<text x="958" y="136" text-anchor="end" style="font:500 13px {M};fill:{DM}">commit</text>'''
-    return frame(1000, 164, inner, glow=False)
+<text x="40" y="50" style="font:600 19px {M};fill:{SOLID}">#{rank}</text><text x="84" y="50" style="font:500 19px {M};fill:{DM}">{e(owner)} /</text>
+<text x="40" y="102" style="font:500 44px {S};fill:url(#ac)">{e(name)}</text>
+<text x="40" y="140" style="font:400 22px {F};fill:{MU}">{e(desc) if desc else "&#160;"}</text>
+<rect x="40" y="162" width="640" height="8" rx="4" fill="#1c1c20"/><rect class="g" x="40" y="162" width="{bw:.1f}" height="8" rx="4" fill="url(#ac)"/>
+<circle cx="958" cy="42" r="7" fill="{col}"/><text x="940" y="49" text-anchor="end" style="font:500 19px {M};fill:{MU}">{e(lang["name"])}</text>
+<text x="958" y="132" text-anchor="end" style="font:700 54px {F};fill:{TX};letter-spacing:-1.5px">{n}</text>
+<text x="958" y="164" text-anchor="end" style="font:500 18px {M};fill:{DM}">commit</text>'''
+    return frame(1000, 196, inner, glow=False)
 
 
 CARD_FILES = {"fonzorandy03/fanta_d": "fantad.svg", "denis7kom/website-turbo-layout": "vibeshop.svg",

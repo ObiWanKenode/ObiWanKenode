@@ -5,7 +5,7 @@ e = html.escape
 F = "Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif"
 S = "'Playfair Display',Didot,'Bodoni 72','Iowan Old Style',Georgia,serif"
 M = "'JetBrains Mono','SFMono-Regular',Consolas,Menlo,monospace"
-BG, PN, BD, TX, MU, DM = "#09090b", "#111114", "#27272a", "#fafafa", "#a1a1aa", "#71717a"
+BG, PN, BD, TX, MU, DM = "#09090b", "#111114", "#2e2e33", "#fafafa", "#d4d4d8", "#a1a1aa"
 GOLD = ("#f3e3b5", "#c9a961")
 SOLID = "#d4b46a"
 
@@ -59,9 +59,10 @@ ICONS = {
 
 
 def button(label, icon, color="gold", w=440, arrow="→", initials=None):
+    h = 84
     c = C[color]
     ic = f'<text x="0" y="5" text-anchor="middle" style="font:800 13px {F};fill:#09090b">{e(initials)}</text>' if initials else ICONS[icon]
-    inner = (f'<rect x="22" y="20" width="32" height="32" rx="8" fill="url(#bi)"/><g transform="translate(38 36)">{ic}</g>'
-             f'<text x="70" y="44" style="font:600 18px {F};fill:{TX}">{e(label)}</text>'
-             f'<text x="{w-26}" y="44" text-anchor="end" style="font:600 18px {F};fill:{c[1]}">{arrow}</text>')
-    return frame(w, 72, inner, glow=False, extra=grad("bi", c), rx=14)
+    inner = (f'<rect x="22" y="22" width="40" height="40" rx="10" fill="url(#bi)"/><g transform="translate(42 42) scale(1.25)">{ic}</g>'
+             f'<text x="80" y="51" style="font:600 23px {F};fill:{TX}">{e(label)}</text>'
+             f'<text x="{w-26}" y="51" text-anchor="end" style="font:600 23px {F};fill:{c[1]}">{arrow}</text>')
+    return frame(w, h, inner, glow=False, extra=grad("bi", c), rx=16)
