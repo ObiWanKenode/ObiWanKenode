@@ -1,20 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150">
-<defs><linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#e34c26"/><stop offset="1" stop-color="#e34c26" stop-opacity=".55"/></linearGradient>
-<radialGradient id="gl" cx="0%" cy="50%" r="60%"><stop offset="0" stop-color="#e34c26" stop-opacity=".22"/><stop offset="1" stop-color="#e34c26" stop-opacity="0"/></radialGradient>
-<clipPath id="c"><rect x="2" y="2" width="996" height="146" rx="18"/></clipPath></defs>
-<style>.r{font:800 20px -apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif;fill:#e34c26} .o{font:600 20px -apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif;fill:#8b949e} .n{font:800 36px -apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif;fill:#f0f6fc}
-.d{font:500 21px -apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif;fill:#c9d1d9} .c{font:800 52px -apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif;fill:#f0f6fc} .cl{font:700 18px -apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif;fill:#8b949e;letter-spacing:2px} .l{font:700 19px -apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif;fill:#c9d1d9}
-.g{animation:grow 1.4s cubic-bezier(.2,.8,.2,1) both} @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-.p{animation:pl 2s ease-in-out infinite} @keyframes pl{0%,100%{opacity:1}50%{opacity:.35}}</style>
-<g clip-path="url(#c)"><rect width="1000" height="150" fill="#0d1117"/><rect width="1000" height="150" fill="url(#gl)"/>
-<rect x="0" y="0" width="8" height="150" fill="#e34c26"/></g>
-<rect x="2" y="2" width="996" height="146" rx="18" fill="none" stroke="#e34c26" stroke-opacity=".55" stroke-width="2"/>
-<text x="40" y="40" class="r">#4</text><text x="82" y="40" class="o">ObiWanKenode /</text>
-<text x="40" y="82" class="n">Giulio-Site</text>
-<text x="40" y="114" class="d">&#160;</text>
-<circle cx="48" cy="134" r="0" fill="none"/>
-<rect x="40" y="128" width="600" height="8" rx="4" fill="#30363d"/>
-<rect class="g" style="transform-origin:40px 0" x="40" y="128" width="22.0" height="8" rx="4" fill="url(#bar)"/>
-<circle class="p" cx="742" cy="44" r="8" fill="#e34c26"/><text x="760" y="51" class="l">HTML</text>
-<text x="958" y="112" text-anchor="end" class="c">3</text><text x="958" y="136" text-anchor="end" class="cl">COMMIT</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="164" viewBox="0 0 1000 164"><defs><linearGradient id="ac" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3e3b5"/><stop offset="1" stop-color="#c9a961"/></linearGradient>
+<pattern id="gr" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity=".045"/></pattern>
+<linearGradient id="tl" x1="0" x2="1"><stop offset="0" stop-color="#f3e3b5" stop-opacity="0"/><stop offset=".5" stop-color="#f3e3b5"/><stop offset="1" stop-color="#f3e3b5" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect width="1000" height="164" rx="16"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="1000" height="164" fill="#09090b"/><rect width="1000" height="164" fill="url(#gr)"/>
+<rect x="150" y="0" width="700" height="1.5" fill="url(#tl)"/></g>
+<rect x=".5" y=".5" width="999" height="163" rx="15.5" fill="none" stroke="#27272a"/><style>.g{animation:grow 1.4s cubic-bezier(.2,.8,.2,1) both;transform-origin:40px 0} @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}</style>
+<text x="40" y="44" style="font:500 15px 'JetBrains Mono','SFMono-Regular',Consolas,Menlo,monospace;fill:#d4b46a">#4</text><text x="76" y="44" style="font:500 15px 'JetBrains Mono','SFMono-Regular',Consolas,Menlo,monospace;fill:#71717a">ObiWanKenode /</text>
+<text x="40" y="88" style="font:500 36px 'Playfair Display',Didot,'Bodoni 72','Iowan Old Style',Georgia,serif;fill:url(#ac)">Giulio-Site</text>
+<text x="40" y="118" style="font:400 18px Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;fill:#a1a1aa">&#160;</text>
+<rect x="40" y="134" width="620" height="6" rx="3" fill="#1c1c20"/><rect class="g" x="40" y="134" width="22.7" height="6" rx="3" fill="url(#ac)"/>
+<circle cx="736" cy="40" r="6" fill="#e34c26"/><text x="750" y="45" style="font:500 15px 'JetBrains Mono','SFMono-Regular',Consolas,Menlo,monospace;fill:#a1a1aa">HTML</text>
+<text x="958" y="110" text-anchor="end" style="font:700 44px Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;fill:#fafafa;letter-spacing:-1.5px">3</text>
+<text x="958" y="136" text-anchor="end" style="font:500 13px 'JetBrains Mono','SFMono-Regular',Consolas,Menlo,monospace;fill:#71717a">commit</text></svg>
