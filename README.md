@@ -6,14 +6,14 @@
 
 <a href="https://github.com/ObiWanKenode/ObiWanKenode/blob/main/CHI-SONO.md"><img src="assets/highlights.svg" width="100%" alt="Web: siti ed e-commerce dal front-end al database · Mobile: app Android in Kotlin e cross-platform con Expo · Team: RAD, SDD, Git e deploy automatizzati" /></a>
 
-## 🚀 Progetti in evidenza
+<img src="assets/t-progetti.svg" width="100%" alt="Progetti in evidenza" />
 
 <a href="https://github.com/fonzorandy03/Fanta_D"><img src="assets/fantad.svg" width="100%" alt="FantaD" /></a>
 <a href="https://github.com/Denis7Kom/website-turbo-layout"><img src="assets/vibeshop.svg" width="100%" alt="VibeShop" /></a>
 <a href="https://github.com/Culobomb-Labs/Study"><img src="assets/study.svg" width="100%" alt="Appunti Unisa" /></a>
 <a href="https://github.com/ObiWanKenode/Giulio-Site"><img src="assets/site.svg" width="100%" alt="Giulio-Site" /></a>
 
-## 🛠️ Tecnologie
+<img src="assets/t-tecnologie.svg" width="100%" alt="Tecnologie" />
 
 <p align="left">
   <a href="https://github.com/ObiWanKenode/ObiWanKenode/blob/main/TECNOLOGIE.md#java" title="Java"><img src="https://skillicons.dev/icons?i=java" width="11%" alt="Java" /></a>
@@ -35,6 +35,13 @@
   <a href="https://github.com/ObiWanKenode/ObiWanKenode/blob/main/TECNOLOGIE.md#vs-code" title="VS Code"><img src="https://skillicons.dev/icons?i=vscode" width="11%" alt="VS Code" /></a>
 </p>
 
-## 📈 Attività
+<img src="assets/t-attivita.svg" width="100%" alt="Attività" />
 
 <a href="https://github.com/ObiWanKenode/ObiWanKenode/blob/main/STATS.md"><img src="assets/stats.svg" width="100%" alt="Statistiche GitHub" /></a>
+
+<img src="assets/t-contatti.svg" width="100%" alt="Contatti" />
+
+<p>
+  <a href="mailto:gpeluso03@gmail.com"><img src="assets/email.svg" width="300" alt="Email: gpeluso03@gmail.com" /></a>
+  <a href="https://www.linkedin.com/in/giulio-alessandro-peluso"><img src="assets/linkedin.svg" width="300" alt="LinkedIn" /></a>
+</p>

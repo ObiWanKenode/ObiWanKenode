@@ -1,11 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="96" viewBox="0 0 500 96">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7f5bff"/><stop offset=".5" stop-color="#4f7cff"/><stop offset="1" stop-color="#00c6ff"/></linearGradient>
-<linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".25"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-<clipPath id="c"><rect x="4" y="4" width="492" height="88" rx="44"/></clipPath></defs>
-<style>.t{font:800 28px -apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Arial,sans-serif;fill:#fff} .e{font:30px -apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Arial,sans-serif}
-.sh{animation:sw 4.5s ease-in-out infinite}@keyframes sw{0%{transform:translateX(-200px) skewX(-20deg)}50%,100%{transform:translateX(700px) skewX(-20deg)}}
-.ar{animation:ar 1.6s ease-in-out infinite}@keyframes ar{0%,100%{transform:translateX(0)}50%{transform:translateX(5px)}}</style>
-<g clip-path="url(#c)"><rect x="4" y="4" width="492" height="88" fill="url(#g)"/><rect class="sh" x="0" y="0" width="120" height="96" fill="url(#s)"/></g>
-<circle cx="52" cy="48" r="28" fill="#fff" fill-opacity=".22"/><text x="52" y="59" text-anchor="middle" class="e">📈</text>
-<text x="96" y="58" class="t">Statistiche</text>
-<g class="ar"><text x="456" y="59" text-anchor="middle" class="t">→</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="72" viewBox="0 0 440 72"><defs><linearGradient id="ac" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3e3b5"/><stop offset="1" stop-color="#c9a961"/></linearGradient>
+<pattern id="gr" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity=".045"/></pattern>
+<linearGradient id="tl" x1="0" x2="1"><stop offset="0" stop-color="#f3e3b5" stop-opacity="0"/><stop offset=".5" stop-color="#f3e3b5"/><stop offset="1" stop-color="#f3e3b5" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect width="440" height="72" rx="14"/></clipPath><linearGradient id="bi" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3e3b5"/><stop offset="1" stop-color="#c9a961"/></linearGradient></defs>
+<g clip-path="url(#c)"><rect width="440" height="72" fill="#09090b"/><rect width="440" height="72" fill="url(#gr)"/>
+<rect x="66" y="0" width="308" height="1.5" fill="url(#tl)"/></g>
+<rect x=".5" y=".5" width="439" height="71" rx="13.5" fill="none" stroke="#27272a"/><rect x="22" y="20" width="32" height="32" rx="8" fill="url(#bi)"/><g transform="translate(38 36)"><g fill="#09090b"><rect x="-7" y="0" width="4" height="7" rx="1"/><rect x="-2" y="-5" width="4" height="12" rx="1"/><rect x="3" y="-8" width="4" height="15" rx="1"/></g></g><text x="70" y="44" style="font:600 18px Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;fill:#fafafa">Statistiche</text><text x="414" y="44" text-anchor="end" style="font:600 18px Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;fill:#c9a961">→</text></svg>

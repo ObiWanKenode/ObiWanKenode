@@ -3,7 +3,8 @@ import json, os, sys, html, datetime, urllib.request
 
 USER = os.environ.get("GH_USER", "ObiWanKenode")
 OUT = os.path.join(os.path.dirname(__file__), "..", "..", "assets", "stats.svg")
-F = "-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif"
+sys.path.insert(0, os.path.dirname(__file__))
+from design import F, S, M, BG, BD, TX, MU, DM, SOLID, C, grad, frame, e  # noqa: E402
 
 QUERY = """
 query($login:String!){ user(login:$login){
@@ -61,111 +62,91 @@ def summarize(u):
 
 
 def render(s):
-    e = html.escape
-    tiles = [("Contributi", s["total"], "nell'ultimo anno"), ("Commit", s["commits"], "nell'ultimo anno"),
-             ("Repository", s["repos"], "personali e di team"), ("Streak", s["streak"], f"record: {s['longest']} giorni")]
-    t = ""
-    for i, (lab, val, sub) in enumerate(tiles):
-        x = 40 + i * 235
-        t += (f'<rect x="{x}" y="78" width="220" height="118" rx="20" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".3"/>'
-              f'<text x="{x+22}" y="110" class="l">{lab}</text><text x="{x+22}" y="158" class="v">{val}</text>'
-              f'<text x="{x+22}" y="182" class="s">{e(sub)}</text>')
-    wk = s["weeks"] or [0]
-    mx = max(wk) or 1
-    bw = 920 / len(wk)
-    bars = "".join(
-        f'<rect x="{40+i*bw+2:.1f}" y="{306-max(4,v/mx*70):.1f}" width="{bw-4:.1f}" height="{max(4,v/mx*70):.1f}" rx="3" fill="#fff" fill-opacity="{.35+.65*v/mx:.2f}"/>'
-        for i, v in enumerate(wk))
+    tiles = [(s["total"], "contributi"), (s["commits"], "commit"), (s["prs"], "pull request"), (s["reviews"], "code review")]
+    inner = (f'<text x="40" y="60" style="font:500 28px {S};fill:url(#ac)">Attività su GitHub</text>'
+             f'<text x="960" y="56" text-anchor="end" style="font:500 13px {M};fill:{DM}">ultimi 12 mesi</text>')
+    for k, (v, l) in enumerate(tiles):
+        x = 40 + k * 232
+        inner += (f'<rect x="{x}" y="84" width="216" height="110" rx="12" fill="#111114" stroke="{BD}"/>'
+                  f'<text x="{x+20}" y="148" style="font:700 44px {F};fill:{TX};letter-spacing:-1.5px">{v}</text>'
+                  f'<text x="{x+20}" y="176" style="font:500 14px {M};fill:{DM}">{l}</text>')
     tot = sum(v[0] for v in s["langs"].values()) or 1
-    top = sorted(s["langs"].items(), key=lambda kv: -kv[1][0])[:6]
-    bar, leg, x = "", "", 40.0
-    for i, (n, (sz, col)) in enumerate(top):
-        w = 920 * sz / tot
-        bar += f'<rect x="{x:.1f}" y="352" width="{w:.1f}" height="16" fill="{col}"/>'
+    top = sorted(s["langs"].items(), key=lambda kv: -kv[1][0])[:4]
+    rest = 100 - sum(100 * v[0] / tot for _, v in top)
+    items = [(n, 100 * v[0] / tot, v[1]) for n, v in top] + ([("Altro", rest, "#3f3f46")] if rest > 0.05 else [])
+    x, bar, leg = 40.0, "", ""
+    for i, (n, p, col) in enumerate(items):
+        w = 920 * p / 100
+        bar += f'<rect x="{x:.1f}" y="222" width="{w:.1f}" height="8" fill="{col}"/>'
         x += w
-        lx = 40 + (i % 3) * 307
-        ly = 400 + (i // 3) * 30
-        leg += (f'<circle cx="{lx+8}" cy="{ly-6}" r="8" fill="{col}" stroke="#fff" stroke-width="2"/>'
-                f'<text x="{lx+24}" y="{ly}" class="lg">{e(n)} <tspan opacity=".75">{100*sz/tot:.1f}%</tspan></text>')
-    bar += f'<rect x="{x:.1f}" y="352" width="{960-x:.1f}" height="16" fill="#fff" fill-opacity=".3"/>'
-    today = datetime.date.today().strftime("%d/%m/%Y")
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="460" viewBox="0 0 1000 460">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6a3df0"/><stop offset=".5" stop-color="#3a47d5"/><stop offset="1" stop-color="#00a3ff"/></linearGradient>
-<radialGradient id="o"><stop offset="0" stop-color="#ff3cac" stop-opacity=".55"/><stop offset="1" stop-color="#ff3cac" stop-opacity="0"/></radialGradient>
-<clipPath id="c"><rect width="1000" height="460" rx="26"/><rect x="40" y="352" width="920" height="16" rx="8"/></clipPath>
-<clipPath id="lb"><rect x="40" y="352" width="920" height="16" rx="8"/></clipPath></defs>
-<style>.h{{font:800 30px {F};fill:#fff}} .u{{font:600 15px {F};fill:#fff;opacity:.7}} .l{{font:700 17px {F};fill:#fff;opacity:.85}}
-.v{{font:800 44px {F};fill:#fff}} .s{{font:500 14px {F};fill:#fff;opacity:.75}} .lg{{font:700 17px {F};fill:#fff}} .k{{font:700 16px {F};fill:#fff;opacity:.85}}
-.o{{animation:o 10s ease-in-out infinite}} @keyframes o{{0%,100%{{transform:translate(0,0)}}50%{{transform:translate(-120px,40px)}}}}</style>
-<g clip-path="url(#c)"><rect width="1000" height="460" fill="url(#g)"/><circle class="o" cx="900" cy="60" r="300" fill="url(#o)"/>
-<text x="40" y="52" class="h">Attività su GitHub</text><text x="960" y="50" text-anchor="end" class="u">aggiornato il {today}</text>
-{t}<text x="40" y="226" class="k">Contributi nelle ultime 26 settimane</text>{bars}
-<text x="40" y="340" class="k">Linguaggi nei miei progetti</text><g clip-path="url(#lb)">{bar}</g>{leg}</g></svg>'''
+        leg += (f'<circle cx="{46+i*184}" cy="262" r="5" fill="{col}"/>'
+                f'<text x="{60+i*184}" y="268" style="font:500 15px {F};fill:#d4d4d8">{e(n)} <tspan fill="{DM}">{p:.1f}%</tspan></text>')
+    inner += f'<clipPath id="lb"><rect x="40" y="222" width="920" height="8" rx="4"/></clipPath><g clip-path="url(#lb)">{bar}</g>{leg}'
+    return frame(1000, 300, inner)
 
 
 MONTHS = ["Gen", "Feb", "Mar", "Apr", "Mag", "Giu", "Lug", "Ago", "Set", "Ott", "Nov", "Dic"]
-SCALE = ["#ffffff26", "#ffd6f0", "#ff8fd1", "#ff3cac", "#c21fff"]
+SCALE = ["#1c1c20", "#4a3f26", "#7d6a3d", "#b3954f", "#f3e3b5"]
 
 
 def heatmap(days):
     if not days:
         return ""
     first = datetime.date.fromisoformat(days[0]["date"])
-    offset = (first.weekday() + 1) % 7  # settimana che inizia di domenica, come su GitHub
+    offset = (first.weekday() + 1) % 7
     mx = max(d["contributionCount"] for d in days) or 1
     cells, months, last_m = "", "", None
     for i, d in enumerate(days):
         k = i + offset
         col, row = k // 7, k % 7
-        x, y = 70 + col * 16.5, 80 + row * 16.5
+        x, y = 70 + col * 16.5, 90 + row * 16.5
         c = d["contributionCount"]
         lvl = 0 if c == 0 else min(4, 1 + int(3 * c / mx))
-        cells += f'<rect x="{x:.1f}" y="{y:.1f}" width="13" height="13" rx="3.5" fill="{SCALE[lvl]}"><title>{d["date"]}: {c}</title></rect>'
+        cells += f'<rect x="{x:.1f}" y="{y:.1f}" width="13" height="13" rx="3" fill="{SCALE[lvl]}"><title>{d["date"]}: {c}</title></rect>'
         dt = datetime.date.fromisoformat(d["date"])
         if row == 0 and dt.month != last_m:
             last_m = dt.month
-            months += f'<text x="{x:.1f}" y="70" class="m">{MONTHS[dt.month-1]}</text>'
-    legend = "".join(f'<rect x="{828+i*18}" y="214" width="13" height="13" rx="3.5" fill="{c}"/>' for i, c in enumerate(SCALE))
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b1145"/><stop offset=".6" stop-color="#2a1660"/><stop offset="1" stop-color="#3a47d5"/></linearGradient>
-<clipPath id="c"><rect width="1000" height="250" rx="26"/></clipPath></defs>
-<style>.h{{font:800 26px {F};fill:#fff}} .m{{font:600 13px {F};fill:#fff;opacity:.75}} .w{{font:600 12px {F};fill:#fff;opacity:.6}}</style>
-<g clip-path="url(#c)"><rect width="1000" height="250" fill="url(#g)"/>
-<text x="40" y="44" class="h">Calendario dei contributi</text>
-{months}<text x="30" y="106" class="w">Lun</text><text x="30" y="139" class="w">Mer</text><text x="30" y="172" class="w">Ven</text>
-{cells}<text x="790" y="225" class="w">Meno</text>{legend}<text x="922" y="225" class="w">Più</text></g></svg>'''
+            months += f'<text x="{x:.1f}" y="80" style="font:500 13px {M};fill:{DM}">{MONTHS[dt.month-1]}</text>'
+    legend = "".join(f'<rect x="{826+i*18}" y="224" width="13" height="13" rx="3" fill="{c}"/>' for i, c in enumerate(SCALE))
+    days_l = "".join(f'<text x="28" y="{y}" style="font:500 12px {M};fill:{DM}">{t}</text>' for t, y in [("Lun", 116), ("Mer", 149), ("Ven", 182)])
+    inner = (f'<text x="40" y="50" style="font:500 28px {S};fill:url(#ac)">Calendario dei contributi</text>'
+             f'{months}{days_l}{cells}<text x="784" y="235" style="font:500 12px {M};fill:{DM}">meno</text>{legend}'
+             f'<text x="920" y="235" style="font:500 12px {M};fill:{DM}">più</text>')
+    return frame(1000, 260, inner)
 
 
 def repo_card(r, n, mx, rank):
-    e = html.escape
     lang = r.get("primaryLanguage") or {"name": "—", "color": "#8b949e"}
     col = lang.get("color") or "#8b949e"
     owner, name = r["nameWithOwner"].split("/")
     desc = (r.get("description") or "").strip()
     if len(desc) > 70:
         desc = desc[:67].rstrip() + "…"
-    pct = n / mx if mx else 0
-    bw = 600 * pct
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150">
-<defs><linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="{col}"/><stop offset="1" stop-color="{col}" stop-opacity=".55"/></linearGradient>
-<radialGradient id="gl" cx="0%" cy="50%" r="60%"><stop offset="0" stop-color="{col}" stop-opacity=".22"/><stop offset="1" stop-color="{col}" stop-opacity="0"/></radialGradient>
-<clipPath id="c"><rect x="2" y="2" width="996" height="146" rx="18"/></clipPath></defs>
-<style>.r{{font:800 20px {F};fill:{col}}} .o{{font:600 20px {F};fill:#8b949e}} .n{{font:800 36px {F};fill:#f0f6fc}}
-.d{{font:500 21px {F};fill:#c9d1d9}} .c{{font:800 52px {F};fill:#f0f6fc}} .cl{{font:700 18px {F};fill:#8b949e;letter-spacing:2px}} .l{{font:700 19px {F};fill:#c9d1d9}}
-.g{{animation:grow 1.4s cubic-bezier(.2,.8,.2,1) both}} @keyframes grow{{from{{transform:scaleX(0)}}to{{transform:scaleX(1)}}}}
-.p{{animation:pl 2s ease-in-out infinite}} @keyframes pl{{0%,100%{{opacity:1}}50%{{opacity:.35}}}}</style>
-<g clip-path="url(#c)"><rect width="1000" height="150" fill="#0d1117"/><rect width="1000" height="150" fill="url(#gl)"/>
-<rect x="0" y="0" width="8" height="150" fill="{col}"/></g>
-<rect x="2" y="2" width="996" height="146" rx="18" fill="none" stroke="{col}" stroke-opacity=".55" stroke-width="2"/>
-<text x="40" y="40" class="r">#{rank}</text><text x="82" y="40" class="o">{e(owner)} /</text>
-<text x="40" y="82" class="n">{e(name)}</text>
-<text x="40" y="114" class="d">{e(desc) if desc else "&#160;"}</text>
-<circle cx="48" cy="134" r="0" fill="none"/>
-<rect x="40" y="128" width="600" height="8" rx="4" fill="#30363d"/>
-<rect class="g" style="transform-origin:40px 0" x="40" y="128" width="{max(bw,8):.1f}" height="8" rx="4" fill="url(#bar)"/>
-<circle class="p" cx="742" cy="44" r="8" fill="{col}"/><text x="760" y="51" class="l">{e(lang["name"])}</text>
-<text x="958" y="112" text-anchor="end" class="c">{n}</text><text x="958" y="136" text-anchor="end" class="cl">COMMIT</text>
-</svg>'''
+    bw = max(8, 620 * (n / mx if mx else 0))
+    inner = f'''<style>.g{{animation:grow 1.4s cubic-bezier(.2,.8,.2,1) both;transform-origin:40px 0}} @keyframes grow{{from{{transform:scaleX(0)}}to{{transform:scaleX(1)}}}}</style>
+<text x="40" y="44" style="font:500 15px {M};fill:{SOLID}">#{rank}</text><text x="76" y="44" style="font:500 15px {M};fill:{DM}">{e(owner)} /</text>
+<text x="40" y="88" style="font:500 36px {S};fill:url(#ac)">{e(name)}</text>
+<text x="40" y="118" style="font:400 18px {F};fill:{MU}">{e(desc) if desc else "&#160;"}</text>
+<rect x="40" y="134" width="620" height="6" rx="3" fill="#1c1c20"/><rect class="g" x="40" y="134" width="{bw:.1f}" height="6" rx="3" fill="url(#ac)"/>
+<circle cx="736" cy="40" r="6" fill="{col}"/><text x="750" y="45" style="font:500 15px {M};fill:{MU}">{e(lang["name"])}</text>
+<text x="958" y="110" text-anchor="end" style="font:700 44px {F};fill:{TX};letter-spacing:-1.5px">{n}</text>
+<text x="958" y="136" text-anchor="end" style="font:500 13px {M};fill:{DM}">commit</text>'''
+    return frame(1000, 164, inner, glow=False)
+
+
+CARD_FILES = {"fonzorandy03/fanta_d": "fantad.svg", "denis7kom/website-turbo-layout": "vibeshop.svg",
+              "culobomb-labs/study": "study.svg", "obiwankenode/giulio-site": "site.svg"}
+
+
+def update_cards(byrepo):
+    import re
+    adir = os.path.dirname(OUT)
+    for r, n in byrepo:
+        fn = CARD_FILES.get(r["nameWithOwner"].lower())
+        p = os.path.join(adir, fn) if fn else None
+        if p and os.path.exists(p):
+            svg = open(p).read()
+            open(p, "w").write(re.sub(r'(<text id="metric"[^>]*>)\d+(</text>)', rf"\g<1>{n}\g<2>", svg))
 
 
 def stats_md(s):
@@ -193,15 +174,15 @@ def stats_md(s):
         cards.append(f'<a href="{r["url"]}"><img src="assets/repo-{slug}.svg" width="100%" alt="{r["nameWithOwner"]}: {n} commit" /></a>')
     repo_rows = "\n".join(cards)
     today = datetime.date.today().strftime("%d/%m/%Y")
-    return f"""<a href="https://github.com/ObiWanKenode"><img src="assets/btn-profilo.svg" width="190" alt="← Torna al profilo" /></a>
+    return f"""<a href="https://github.com/ObiWanKenode"><img src="assets/btn-profilo.svg" width="230" alt="← Torna al profilo" /></a>
 
-# 📈 Statistiche GitHub
+<img src="assets/t-statistiche.svg" width="100%" alt="Statistiche GitHub" />
 
 <a href="https://github.com/ObiWanKenode"><img src="assets/stats.svg" width="100%" alt="Riepilogo" /></a>
 
 <a href="https://github.com/ObiWanKenode"><img src="assets/heatmap.svg" width="100%" alt="Calendario dei contributi" /></a>
 
-## Riepilogo dell'ultimo anno
+<img src="assets/t-riepilogo.svg" width="100%" alt="Riepilogo dell'ultimo anno" />
 
 | | |
 |---|---|
@@ -218,11 +199,11 @@ def stats_md(s):
 | **Streak record** | {s['longest']} giorni |
 | **Repository (personali e di team)** | {s['repos']} |
 
-## Commit per progetto
+<img src="assets/t-commit-progetto.svg" width="100%" alt="Commit per progetto" />
 
 {repo_rows or "_Nessun commit nell'ultimo anno._"}
 
-## Linguaggi
+<img src="assets/t-linguaggi.svg" width="100%" alt="Linguaggi" />
 
 | Linguaggio | Quota |
 |---|---|
@@ -230,19 +211,13 @@ def stats_md(s):
 
 <sub>Aggiornato automaticamente il {today}.</sub>
 
-<a href="https://github.com/ObiWanKenode"><img src="assets/btn-profilo.svg" width="190" alt="← Torna al profilo" /></a>
+<a href="https://github.com/ObiWanKenode"><img src="assets/btn-profilo.svg" width="230" alt="← Torna al profilo" /></a>
 """
 
 
 if __name__ == "__main__":
-    if len(sys.argv) > 1 and sys.argv[1] == "--demo":
-        demo = {"total": 412, "commits": 356, "prs": 21, "repos": 6, "stars": 6, "streak": 9, "longest": 23,
-                "weeks": [3, 0, 5, 12, 8, 2, 0, 14, 22, 9, 4, 6, 18, 25, 11, 7, 0, 3, 16, 20, 13, 9, 27, 31, 12, 19],
-                "langs": {"TypeScript": [500, "#3178c6"], "Java": [380, "#b07219"], "HTML": [300, "#e34c26"],
-                          "JavaScript": [200, "#f1e05a"], "CSS": [150, "#663399"], "Python": [90, "#3572A5"]}}
-        open(OUT, "w").write(render(demo))
-    else:
-        s = summarize(fetch())
-        open(OUT, "w").write(render(s))
-        open(os.path.join(os.path.dirname(OUT), "heatmap.svg"), "w").write(heatmap(s["days"]))
-        open(os.path.join(os.path.dirname(OUT), "..", "STATS.md"), "w").write(stats_md(s))
+    s = summarize(fetch())
+    open(OUT, "w").write(render(s))
+    open(os.path.join(os.path.dirname(OUT), "heatmap.svg"), "w").write(heatmap(s["days"]))
+    open(os.path.join(os.path.dirname(OUT), "..", "STATS.md"), "w").write(stats_md(s))
+    update_cards(s["byrepo"])

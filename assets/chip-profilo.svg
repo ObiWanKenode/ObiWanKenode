@@ -1,11 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="388" height="72" viewBox="0 0 388 72">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff3cac"/><stop offset=".5" stop-color="#784ba0"/><stop offset="1" stop-color="#2b86c5"/></linearGradient>
-<linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".25"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-<clipPath id="c"><rect x="4" y="4" width="380" height="64" rx="32"/></clipPath></defs>
-<style>.t{font:800 24px -apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Arial,sans-serif;fill:#fff} .e{font:26px -apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Arial,sans-serif}
-.sh{animation:sw 4.5s ease-in-out infinite}@keyframes sw{0%{transform:translateX(-200px) skewX(-20deg)}50%,100%{transform:translateX(588px) skewX(-20deg)}}
-.ar{animation:ar 1.6s ease-in-out infinite}@keyframes ar{0%,100%{transform:translateX(0)}50%{transform:translateX(5px)}}</style>
-<g clip-path="url(#c)"><rect x="4" y="4" width="380" height="64" fill="url(#g)"/><rect class="sh" x="0" y="0" width="120" height="72" fill="url(#s)"/></g>
-<circle cx="40.0" cy="36.0" r="20.0" fill="#fff" fill-opacity=".22"/><text x="40.0" y="45.120000000000005" text-anchor="middle" class="e">👤</text>
-<text x="80" y="44.64" class="t">Questo profilo</text>
-<g class="ar"><text x="348" y="44.64" text-anchor="middle" class="t">→</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="304" height="72" viewBox="0 0 304 72"><defs><linearGradient id="ac" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3e3b5"/><stop offset="1" stop-color="#c9a961"/></linearGradient>
+<pattern id="gr" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity=".045"/></pattern>
+<linearGradient id="tl" x1="0" x2="1"><stop offset="0" stop-color="#f3e3b5" stop-opacity="0"/><stop offset=".5" stop-color="#f3e3b5"/><stop offset="1" stop-color="#f3e3b5" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect width="304" height="72" rx="14"/></clipPath><linearGradient id="bi" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3e3b5"/><stop offset="1" stop-color="#c9a961"/></linearGradient></defs>
+<g clip-path="url(#c)"><rect width="304" height="72" fill="#09090b"/><rect width="304" height="72" fill="url(#gr)"/>
+<rect x="46" y="0" width="213" height="1.5" fill="url(#tl)"/></g>
+<rect x=".5" y=".5" width="303" height="71" rx="13.5" fill="none" stroke="#27272a"/><rect x="22" y="20" width="32" height="32" rx="8" fill="url(#bi)"/><g transform="translate(38 36)"><text x="0" y="5" text-anchor="middle" style="font:800 13px Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;fill:#09090b">GP</text></g><text x="70" y="44" style="font:600 18px Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;fill:#fafafa">Questo profilo</text><text x="278" y="44" text-anchor="end" style="font:600 18px Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;fill:#c9a961">→</text></svg>
