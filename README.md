@@ -1,19 +1,19 @@
 <a href="https://github.com/ObiWanKenode/ObiWanKenode/blob/main/CHI-SONO.md">
-  <img src="img/banner.svg?v=202612111633" width="100%" alt="Giulio Peluso — Software Developer, Web & Mobile" />
+  <img src="img/banner.svg?v=202612111638" width="100%" alt="Giulio Peluso — Software Developer, Web & Mobile" />
 </a>
 
 <br />
 
-<a href="https://github.com/ObiWanKenode/ObiWanKenode/blob/main/CHI-SONO.md"><img src="img/highlights.svg?v=202612111633" width="100%" alt="Web: siti ed e-commerce dal front-end al database · Mobile: app Android in Kotlin e cross-platform con Expo · Team: RAD, SDD, Git e deploy automatizzati" /></a>
+<a href="https://github.com/ObiWanKenode/ObiWanKenode/blob/main/CHI-SONO.md"><img src="img/highlights.svg?v=202612111638" width="100%" alt="Web: siti ed e-commerce dal front-end al database · Mobile: app Android in Kotlin e cross-platform con Expo · Team: RAD, SDD, Git e deploy automatizzati" /></a>
 
-<img src="img/t-progetti.svg?v=202612111633" width="100%" alt="Progetti in evidenza" />
+<img src="img/t-progetti.svg?v=202612111638" width="100%" alt="Progetti in evidenza" />
 
-<a href="https://github.com/fonzorandy03/Fanta_D"><img src="img/fantad.svg?v=202612111633" width="100%" alt="FantaD" /></a>
-<a href="https://github.com/Denis7Kom/website-turbo-layout"><img src="img/vibeshop.svg?v=202612111633" width="100%" alt="VibeShop" /></a>
-<a href="https://github.com/Culobomb-Labs/Study"><img src="img/study.svg?v=202612111633" width="100%" alt="Appunti Unisa" /></a>
-<a href="https://github.com/ObiWanKenode/Giulio-Site"><img src="img/site.svg?v=202612111633" width="100%" alt="Giulio-Site" /></a>
+<a href="https://github.com/fonzorandy03/Fanta_D"><img src="img/fantad.svg?v=202612111638" width="100%" alt="FantaD" /></a>
+<a href="https://github.com/Denis7Kom/website-turbo-layout"><img src="img/vibeshop.svg?v=202612111638" width="100%" alt="VibeShop" /></a>
+<a href="https://github.com/Culobomb-Labs/Study"><img src="img/study.svg?v=202612111638" width="100%" alt="Appunti Unisa" /></a>
+<a href="https://github.com/ObiWanKenode/Giulio-Site"><img src="img/site.svg?v=202612111638" width="100%" alt="Giulio-Site" /></a>
 
-<img src="img/t-tecnologie.svg?v=202612111633" width="100%" alt="Tecnologie" />
+<img src="img/t-tecnologie.svg?v=202612111638" width="100%" alt="Tecnologie" />
 
 <p align="left">
   <a href="https://github.com/ObiWanKenode/ObiWanKenode/blob/main/TECNOLOGIE.md#java" title="Java"><img src="https://skillicons.dev/icons?i=java" width="11%" alt="Java" /></a>
@@ -35,13 +35,13 @@
   <a href="https://github.com/ObiWanKenode/ObiWanKenode/blob/main/TECNOLOGIE.md#vs-code" title="VS Code"><img src="https://skillicons.dev/icons?i=vscode" width="11%" alt="VS Code" /></a>
 </p>
 
-<img src="img/t-attivita.svg?v=202612111633" width="100%" alt="Attività" />
+<img src="img/t-attivita.svg?v=202612111638" width="100%" alt="Attività" />
 
-<a href="https://github.com/ObiWanKenode/ObiWanKenode/blob/main/STATS.md"><img src="img/stats.svg?v=202612111633" width="100%" alt="Statistiche GitHub" /></a>
+<a href="https://github.com/ObiWanKenode/ObiWanKenode/blob/main/STATS.md"><img src="img/stats.svg?v=202612111638" width="100%" alt="Statistiche GitHub" /></a>
 
-<img src="img/t-contatti.svg?v=202612111633" width="100%" alt="Contatti" />
+<img src="img/t-contatti.svg?v=202612111638" width="100%" alt="Contatti" />
 
 <p>
-  <a href="mailto:gpeluso03@gmail.com"><img src="img/email.svg?v=202612111633" width="300" alt="Email: gpeluso03@gmail.com" /></a>
-  <a href="https://www.linkedin.com/in/giulio-alessandro-peluso"><img src="img/linkedin.svg?v=202612111633" width="300" alt="LinkedIn" /></a>
+  <a href="mailto:gpeluso03@gmail.com"><img src="img/email.svg?v=202612111638" width="300" alt="Email: gpeluso03@gmail.com" /></a>
+  <a href="https://www.linkedin.com/in/giulio-alessandro-peluso"><img src="img/linkedin.svg?v=202612111638" width="300" alt="LinkedIn" /></a>
 </p>
