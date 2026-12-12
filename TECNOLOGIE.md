@@ -1,6 +1,6 @@
-<a href="https://github.com/ObiWanKenode"><img src="img/btn-profilo.svg?v=202612111941" width="230" alt="← Torna al profilo" /></a>
+<a href="https://github.com/ObiWanKenode"><img src="img/btn-profilo.svg?v=202612121822" width="230" alt="← Torna al profilo" /></a>
 
-<img src="img/t-tecnologie.svg?v=202612111941" width="100%" alt="Tecnologie" />
+<img src="img/t-tecnologie.svg?v=202612121822" width="100%" alt="Tecnologie" />
 
 Una breve guida alle tecnologie con cui lavoro: cosa sono, a cosa servono e dove trovare la documentazione ufficiale.
 
@@ -26,7 +26,7 @@ Una breve guida alle tecnologie con cui lavoro: cosa sono, a cosa servono e dove
 
 
 <a name="java"></a>
-<img src="img/t-tech-java.svg?v=202612111941" width="100%" alt="Java" />
+<img src="img/t-tech-java.svg?v=202612121822" width="100%" alt="Java" />
 
 <img src="https://skillicons.dev/icons?i=java" width="44" align="left" alt="Java" />
 
@@ -35,13 +35,13 @@ Linguaggio orientato agli oggetti, fortemente tipizzato, che gira sulla Java Vir
 <br clear="left" />
 
 <p>
-  <a href="https://docs.oracle.com/en/java/"><img src="img/btn-docs.svg?v=202612111941" height="50" alt="Documentazione ufficiale di Java" /></a>
-  <a href="https://github.com/Denis7Kom/website-turbo-layout"><img src="img/chip-vibeshop.svg?v=202612111941" height="50" alt="Usato in VibeShop" /></a>
+  <a href="https://docs.oracle.com/en/java/"><img src="img/btn-docs.svg?v=202612121822" height="50" alt="Documentazione ufficiale di Java" /></a>
+  <a href="https://github.com/Denis7Kom/website-turbo-layout"><img src="img/chip-vibeshop.svg?v=202612121822" height="50" alt="Usato in VibeShop" /></a>
 </p>
 
 
 <a name="kotlin"></a>
-<img src="img/t-tech-kotlin.svg?v=202612111941" width="100%" alt="Kotlin" />
+<img src="img/t-tech-kotlin.svg?v=202612121822" width="100%" alt="Kotlin" />
 
 <img src="https://skillicons.dev/icons?i=kotlin" width="44" align="left" alt="Kotlin" />
 
@@ -50,12 +50,12 @@ Linguaggio moderno e conciso creato da JetBrains, interoperabile al 100% con Jav
 <br clear="left" />
 
 <p>
-  <a href="https://kotlinlang.org/docs/home.html"><img src="img/btn-docs.svg?v=202612111941" height="50" alt="Documentazione ufficiale di Kotlin" /></a>
+  <a href="https://kotlinlang.org/docs/home.html"><img src="img/btn-docs.svg?v=202612121822" height="50" alt="Documentazione ufficiale di Kotlin" /></a>
 </p>
 
 
 <a name="typescript"></a>
-<img src="img/t-tech-typescript.svg?v=202612111941" width="100%" alt="TypeScript" />
+<img src="img/t-tech-typescript.svg?v=202612121822" width="100%" alt="TypeScript" />
 
 <img src="https://skillicons.dev/icons?i=ts" width="44" align="left" alt="TypeScript" />
 
@@ -64,13 +64,13 @@ Estensione di JavaScript che aggiunge i tipi statici. Gli errori vengono interce
 <br clear="left" />
 
 <p>
-  <a href="https://www.typescriptlang.org/docs/"><img src="img/btn-docs.svg?v=202612111941" height="50" alt="Documentazione ufficiale di TypeScript" /></a>
-  <a href="https://github.com/fonzorandy03/Fanta_D"><img src="img/chip-fantad.svg?v=202612111941" height="50" alt="Usato in FantaD" /></a>
+  <a href="https://www.typescriptlang.org/docs/"><img src="img/btn-docs.svg?v=202612121822" height="50" alt="Documentazione ufficiale di TypeScript" /></a>
+  <a href="https://github.com/fonzorandy03/Fanta_D"><img src="img/chip-fantad.svg?v=202612121822" height="50" alt="Usato in FantaD" /></a>
 </p>
 
 
 <a name="javascript"></a>
-<img src="img/t-tech-javascript.svg?v=202612111941" width="100%" alt="JavaScript" />
+<img src="img/t-tech-javascript.svg?v=202612121822" width="100%" alt="JavaScript" />
 
 <img src="https://skillicons.dev/icons?i=js" width="44" align="left" alt="JavaScript" />
 
@@ -79,14 +79,14 @@ Il linguaggio del web: rende interattive le pagine nel browser e, con Node.js, s
 <br clear="left" />
 
 <p>
-  <a href="https://developer.mozilla.org/it/docs/Web/JavaScript"><img src="img/btn-docs.svg?v=202612111941" height="50" alt="Documentazione ufficiale di JavaScript" /></a>
-  <a href="https://github.com/ObiWanKenode/Giulio-Site"><img src="img/chip-site.svg?v=202612111941" height="50" alt="Usato in Giulio-Site" /></a>
-  <a href="https://github.com/Denis7Kom/website-turbo-layout"><img src="img/chip-vibeshop.svg?v=202612111941" height="50" alt="Usato in VibeShop" /></a>
+  <a href="https://developer.mozilla.org/it/docs/Web/JavaScript"><img src="img/btn-docs.svg?v=202612121822" height="50" alt="Documentazione ufficiale di JavaScript" /></a>
+  <a href="https://github.com/ObiWanKenode/Giulio-Site"><img src="img/chip-site.svg?v=202612121822" height="50" alt="Usato in Giulio-Site" /></a>
+  <a href="https://github.com/Denis7Kom/website-turbo-layout"><img src="img/chip-vibeshop.svg?v=202612121822" height="50" alt="Usato in VibeShop" /></a>
 </p>
 
 
 <a name="python"></a>
-<img src="img/t-tech-python.svg?v=202612111941" width="100%" alt="Python" />
+<img src="img/t-tech-python.svg?v=202612121822" width="100%" alt="Python" />
 
 <img src="https://skillicons.dev/icons?i=python" width="44" align="left" alt="Python" />
 
@@ -95,13 +95,13 @@ Linguaggio dalla sintassi leggibile e versatile, usato per automazione, script, 
 <br clear="left" />
 
 <p>
-  <a href="https://docs.python.org/3/"><img src="img/btn-docs.svg?v=202612111941" height="50" alt="Documentazione ufficiale di Python" /></a>
-  <a href="https://github.com/Culobomb-Labs/Study"><img src="img/chip-study.svg?v=202612111941" height="50" alt="Usato in Appunti Unisa" /></a>
+  <a href="https://docs.python.org/3/"><img src="img/btn-docs.svg?v=202612121822" height="50" alt="Documentazione ufficiale di Python" /></a>
+  <a href="https://github.com/Culobomb-Labs/Study"><img src="img/chip-study.svg?v=202612121822" height="50" alt="Usato in Appunti Unisa" /></a>
 </p>
 
 
 <a name="html"></a>
-<img src="img/t-tech-html.svg?v=202612111941" width="100%" alt="HTML" />
+<img src="img/t-tech-html.svg?v=202612121822" width="100%" alt="HTML" />
 
 <img src="https://skillicons.dev/icons?i=html" width="44" align="left" alt="HTML" />
 
@@ -110,14 +110,14 @@ Linguaggio di markup che definisce struttura e contenuto delle pagine web: titol
 <br clear="left" />
 
 <p>
-  <a href="https://developer.mozilla.org/it/docs/Web/HTML"><img src="img/btn-docs.svg?v=202612111941" height="50" alt="Documentazione ufficiale di HTML" /></a>
-  <a href="https://github.com/ObiWanKenode/Giulio-Site"><img src="img/chip-site.svg?v=202612111941" height="50" alt="Usato in Giulio-Site" /></a>
-  <a href="https://github.com/Culobomb-Labs/Study"><img src="img/chip-study.svg?v=202612111941" height="50" alt="Usato in Appunti Unisa" /></a>
+  <a href="https://developer.mozilla.org/it/docs/Web/HTML"><img src="img/btn-docs.svg?v=202612121822" height="50" alt="Documentazione ufficiale di HTML" /></a>
+  <a href="https://github.com/ObiWanKenode/Giulio-Site"><img src="img/chip-site.svg?v=202612121822" height="50" alt="Usato in Giulio-Site" /></a>
+  <a href="https://github.com/Culobomb-Labs/Study"><img src="img/chip-study.svg?v=202612121822" height="50" alt="Usato in Appunti Unisa" /></a>
 </p>
 
 
 <a name="css"></a>
-<img src="img/t-tech-css.svg?v=202612111941" width="100%" alt="CSS" />
+<img src="img/t-tech-css.svg?v=202612121822" width="100%" alt="CSS" />
 
 <img src="https://skillicons.dev/icons?i=css" width="44" align="left" alt="CSS" />
 
@@ -126,13 +126,13 @@ Linguaggio che descrive l'aspetto delle pagine: colori, tipografia, layout, anim
 <br clear="left" />
 
 <p>
-  <a href="https://developer.mozilla.org/it/docs/Web/CSS"><img src="img/btn-docs.svg?v=202612111941" height="50" alt="Documentazione ufficiale di CSS" /></a>
-  <a href="https://github.com/ObiWanKenode/Giulio-Site"><img src="img/chip-site.svg?v=202612111941" height="50" alt="Usato in Giulio-Site" /></a>
+  <a href="https://developer.mozilla.org/it/docs/Web/CSS"><img src="img/btn-docs.svg?v=202612121822" height="50" alt="Documentazione ufficiale di CSS" /></a>
+  <a href="https://github.com/ObiWanKenode/Giulio-Site"><img src="img/chip-site.svg?v=202612121822" height="50" alt="Usato in Giulio-Site" /></a>
 </p>
 
 
 <a name="react-native"></a>
-<img src="img/t-tech-react-native.svg?v=202612111941" width="100%" alt="React Native" />
+<img src="img/t-tech-react-native.svg?v=202612121822" width="100%" alt="React Native" />
 
 <img src="https://skillicons.dev/icons?i=react" width="44" align="left" alt="React Native" />
 
@@ -141,13 +141,13 @@ Framework di Meta per creare app mobile native per Android e iOS da un unico cod
 <br clear="left" />
 
 <p>
-  <a href="https://reactnative.dev/docs/getting-started"><img src="img/btn-docs.svg?v=202612111941" height="50" alt="Documentazione ufficiale di React Native" /></a>
-  <a href="https://github.com/fonzorandy03/Fanta_D"><img src="img/chip-fantad.svg?v=202612111941" height="50" alt="Usato in FantaD" /></a>
+  <a href="https://reactnative.dev/docs/getting-started"><img src="img/btn-docs.svg?v=202612121822" height="50" alt="Documentazione ufficiale di React Native" /></a>
+  <a href="https://github.com/fonzorandy03/Fanta_D"><img src="img/chip-fantad.svg?v=202612121822" height="50" alt="Usato in FantaD" /></a>
 </p>
 
 
 <a name="android-studio"></a>
-<img src="img/t-tech-android-studio.svg?v=202612111941" width="100%" alt="Android Studio" />
+<img src="img/t-tech-android-studio.svg?v=202612121822" width="100%" alt="Android Studio" />
 
 <img src="https://skillicons.dev/icons?i=androidstudio" width="44" align="left" alt="Android Studio" />
 
@@ -156,12 +156,12 @@ L'ambiente di sviluppo ufficiale per Android, basato su IntelliJ IDEA. Include e
 <br clear="left" />
 
 <p>
-  <a href="https://developer.android.com/studio/intro"><img src="img/btn-docs.svg?v=202612111941" height="50" alt="Documentazione ufficiale di Android Studio" /></a>
+  <a href="https://developer.android.com/studio/intro"><img src="img/btn-docs.svg?v=202612121822" height="50" alt="Documentazione ufficiale di Android Studio" /></a>
 </p>
 
 
 <a name="mysql"></a>
-<img src="img/t-tech-mysql.svg?v=202612111941" width="100%" alt="MySQL" />
+<img src="img/t-tech-mysql.svg?v=202612121822" width="100%" alt="MySQL" />
 
 <img src="https://skillicons.dev/icons?i=mysql" width="44" align="left" alt="MySQL" />
 
@@ -170,13 +170,13 @@ Database relazionale open source tra i più diffusi al mondo. Organizza i dati i
 <br clear="left" />
 
 <p>
-  <a href="https://dev.mysql.com/doc/"><img src="img/btn-docs.svg?v=202612111941" height="50" alt="Documentazione ufficiale di MySQL" /></a>
-  <a href="https://github.com/Denis7Kom/website-turbo-layout"><img src="img/chip-vibeshop.svg?v=202612111941" height="50" alt="Usato in VibeShop" /></a>
+  <a href="https://dev.mysql.com/doc/"><img src="img/btn-docs.svg?v=202612121822" height="50" alt="Documentazione ufficiale di MySQL" /></a>
+  <a href="https://github.com/Denis7Kom/website-turbo-layout"><img src="img/chip-vibeshop.svg?v=202612121822" height="50" alt="Usato in VibeShop" /></a>
 </p>
 
 
 <a name="postgresql"></a>
-<img src="img/t-tech-postgresql.svg?v=202612111941" width="100%" alt="PostgreSQL" />
+<img src="img/t-tech-postgresql.svg?v=202612121822" width="100%" alt="PostgreSQL" />
 
 <img src="https://skillicons.dev/icons?i=postgres" width="44" align="left" alt="PostgreSQL" />
 
@@ -185,13 +185,13 @@ Database relazionale open source avanzato, noto per affidabilità e rispetto deg
 <br clear="left" />
 
 <p>
-  <a href="https://www.postgresql.org/docs/"><img src="img/btn-docs.svg?v=202612111941" height="50" alt="Documentazione ufficiale di PostgreSQL" /></a>
-  <a href="https://github.com/fonzorandy03/Fanta_D"><img src="img/chip-fantad.svg?v=202612111941" height="50" alt="Usato in FantaD" /></a>
+  <a href="https://www.postgresql.org/docs/"><img src="img/btn-docs.svg?v=202612121822" height="50" alt="Documentazione ufficiale di PostgreSQL" /></a>
+  <a href="https://github.com/fonzorandy03/Fanta_D"><img src="img/chip-fantad.svg?v=202612121822" height="50" alt="Usato in FantaD" /></a>
 </p>
 
 
 <a name="supabase"></a>
-<img src="img/t-tech-supabase.svg?v=202612111941" width="100%" alt="Supabase" />
+<img src="img/t-tech-supabase.svg?v=202612121822" width="100%" alt="Supabase" />
 
 <img src="https://skillicons.dev/icons?i=supabase" width="44" align="left" alt="Supabase" />
 
@@ -200,13 +200,13 @@ Piattaforma backend open source costruita su PostgreSQL. Offre database, autenti
 <br clear="left" />
 
 <p>
-  <a href="https://supabase.com/docs"><img src="img/btn-docs.svg?v=202612111941" height="50" alt="Documentazione ufficiale di Supabase" /></a>
-  <a href="https://github.com/fonzorandy03/Fanta_D"><img src="img/chip-fantad.svg?v=202612111941" height="50" alt="Usato in FantaD" /></a>
+  <a href="https://supabase.com/docs"><img src="img/btn-docs.svg?v=202612121822" height="50" alt="Documentazione ufficiale di Supabase" /></a>
+  <a href="https://github.com/fonzorandy03/Fanta_D"><img src="img/chip-fantad.svg?v=202612121822" height="50" alt="Usato in FantaD" /></a>
 </p>
 
 
 <a name="firebase"></a>
-<img src="img/t-tech-firebase.svg?v=202612111941" width="100%" alt="Firebase" />
+<img src="img/t-tech-firebase.svg?v=202612121822" width="100%" alt="Firebase" />
 
 <img src="https://skillicons.dev/icons?i=firebase" width="44" align="left" alt="Firebase" />
 
@@ -215,13 +215,13 @@ Piattaforma di Google per app web e mobile: autenticazione, database Firestore, 
 <br clear="left" />
 
 <p>
-  <a href="https://firebase.google.com/docs"><img src="img/btn-docs.svg?v=202612111941" height="50" alt="Documentazione ufficiale di Firebase" /></a>
-  <a href="https://github.com/Culobomb-Labs/Study"><img src="img/chip-study.svg?v=202612111941" height="50" alt="Usato in Appunti Unisa" /></a>
+  <a href="https://firebase.google.com/docs"><img src="img/btn-docs.svg?v=202612121822" height="50" alt="Documentazione ufficiale di Firebase" /></a>
+  <a href="https://github.com/Culobomb-Labs/Study"><img src="img/chip-study.svg?v=202612121822" height="50" alt="Usato in Appunti Unisa" /></a>
 </p>
 
 
 <a name="git"></a>
-<img src="img/t-tech-git.svg?v=202612111941" width="100%" alt="Git" />
+<img src="img/t-tech-git.svg?v=202612121822" width="100%" alt="Git" />
 
 <img src="https://skillicons.dev/icons?i=git" width="44" align="left" alt="Git" />
 
@@ -230,12 +230,12 @@ Sistema di controllo versione distribuito: traccia ogni modifica al codice, perm
 <br clear="left" />
 
 <p>
-  <a href="https://git-scm.com/doc"><img src="img/btn-docs.svg?v=202612111941" height="50" alt="Documentazione ufficiale di Git" /></a>
+  <a href="https://git-scm.com/doc"><img src="img/btn-docs.svg?v=202612121822" height="50" alt="Documentazione ufficiale di Git" /></a>
 </p>
 
 
 <a name="github-actions"></a>
-<img src="img/t-tech-github-actions.svg?v=202612111941" width="100%" alt="GitHub Actions" />
+<img src="img/t-tech-github-actions.svg?v=202612121822" width="100%" alt="GitHub Actions" />
 
 <img src="https://skillicons.dev/icons?i=githubactions" width="44" align="left" alt="GitHub Actions" />
 
@@ -244,14 +244,14 @@ Servizio di automazione integrato in GitHub. Esegue test, build e deploy a ogni 
 <br clear="left" />
 
 <p>
-  <a href="https://docs.github.com/actions"><img src="img/btn-docs.svg?v=202612111941" height="50" alt="Documentazione ufficiale di GitHub Actions" /></a>
-  <a href="https://github.com/Culobomb-Labs/Study"><img src="img/chip-study.svg?v=202612111941" height="50" alt="Usato in Appunti Unisa" /></a>
-  <a href="https://github.com/ObiWanKenode/ObiWanKenode"><img src="img/chip-profilo.svg?v=202612111941" height="50" alt="Usato in Questo profilo" /></a>
+  <a href="https://docs.github.com/actions"><img src="img/btn-docs.svg?v=202612121822" height="50" alt="Documentazione ufficiale di GitHub Actions" /></a>
+  <a href="https://github.com/Culobomb-Labs/Study"><img src="img/chip-study.svg?v=202612121822" height="50" alt="Usato in Appunti Unisa" /></a>
+  <a href="https://github.com/ObiWanKenode/ObiWanKenode"><img src="img/chip-profilo.svg?v=202612121822" height="50" alt="Usato in Questo profilo" /></a>
 </p>
 
 
 <a name="vs-code"></a>
-<img src="img/t-tech-vs-code.svg?v=202612111941" width="100%" alt="VS Code" />
+<img src="img/t-tech-vs-code.svg?v=202612121822" width="100%" alt="VS Code" />
 
 <img src="https://skillicons.dev/icons?i=vscode" width="44" align="left" alt="VS Code" />
 
@@ -260,9 +260,9 @@ Editor di codice gratuito di Microsoft, leggero ma potente: debug integrato, ter
 <br clear="left" />
 
 <p>
-  <a href="https://code.visualstudio.com/docs"><img src="img/btn-docs.svg?v=202612111941" height="50" alt="Documentazione ufficiale di VS Code" /></a>
+  <a href="https://code.visualstudio.com/docs"><img src="img/btn-docs.svg?v=202612121822" height="50" alt="Documentazione ufficiale di VS Code" /></a>
 </p>
 
 
 
-<a href="https://github.com/ObiWanKenode"><img src="img/btn-profilo.svg?v=202612111941" width="230" alt="← Torna al profilo" /></a>
+<a href="https://github.com/ObiWanKenode"><img src="img/btn-profilo.svg?v=202612121822" width="230" alt="← Torna al profilo" /></a>
