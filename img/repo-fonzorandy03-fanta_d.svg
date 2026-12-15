@@ -8,7 +8,7 @@
 <text x="40" y="50" style="font:600 19px 'JetBrains Mono','SFMono-Regular',Consolas,Menlo,monospace;fill:#d4b46a">#2</text><text x="84" y="50" style="font:500 19px 'JetBrains Mono','SFMono-Regular',Consolas,Menlo,monospace;fill:#a1a1aa">fonzorandy03 /</text>
 <text x="40" y="102" style="font:500 44px 'Playfair Display',Didot,'Bodoni 72','Iowan Old Style',Georgia,serif;fill:url(#ac)">Fanta_D</text>
 <text x="40" y="140" style="font:400 22px Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;fill:#d4d4d8">&#160;</text>
-<rect x="40" y="162" width="640" height="8" rx="4" fill="#1c1c20"/><rect class="g" x="40" y="162" width="99.2" height="8" rx="4" fill="url(#ac)"/>
+<rect x="40" y="162" width="640" height="8" rx="4" fill="#1c1c20"/><rect class="g" x="40" y="162" width="94.1" height="8" rx="4" fill="url(#ac)"/>
 <circle cx="958" cy="42" r="7" fill="#3178c6"/><text x="940" y="49" text-anchor="end" style="font:500 19px 'JetBrains Mono','SFMono-Regular',Consolas,Menlo,monospace;fill:#d4d4d8">TypeScript</text>
 <text x="958" y="132" text-anchor="end" style="font:700 54px Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;fill:#fafafa;letter-spacing:-1.5px">20</text>
 <text x="958" y="164" text-anchor="end" style="font:500 18px 'JetBrains Mono','SFMono-Regular',Consolas,Menlo,monospace;fill:#a1a1aa">commit</text></svg>
